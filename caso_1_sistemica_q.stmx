@@ -1,0 +1,1236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmile version="1.0" xmlns="http://docs.oasis-open.org/xmile/ns/XMILE/v1.0" xmlns:isee="http://iseesystems.com/XMILE">
+	<header>
+		<smile version="1.0" namespace="std, isee"/>
+		<name>caso 1 sistemica q sfd 3 julio26</name>
+		<uuid>a787bd84-1365-4ded-9cd8-0ed3ca6bf5bb</uuid>
+		<vendor>isee systems, inc.</vendor>
+		<product version="4.3" isee:build_number="3952" isee:saved_by_v1="true" lang="en">Stella Architect</product>
+	</header>
+	<ai_information>
+		<status verified="true" mixed="false" trusted="true" tampered="true" uses="true" analyzed="true" log_truncated="false" timestamp="1783198034" algorithm="ed25519" keyurl="https://iseesystems.com/keys/stella01.txt" want_var_info="true" want_var_status="true" want_log="true" sampling="1" signature="28ooqNq3Tr80pVOWNVpZldo6fjYJydeIiX2aVhcc5Qqw1rxm5Y1XB5pxe0fKGX/i+P7igbjXZCBjLAYcp1WMCw=="/>
+		<agentic_log>
+			<message type="agent_text" content="Merlin (Claude) — What can I do for you today?" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="Actúa como el motor cuantitativo de sd-ai. Vamos a realizar la transición física del Diagrama Causal de 10 variables al Diagrama de Stocks y Flujos (SFD) cuantitativo.
+
+Por favor, configura las siguientes variables, ecuaciones e inicializaciones cuidando el uso de comas ',' como separadores:
+
+1. CONFIGURACIÓN DE ACUMULADORES (STOCKS NO-NEGATIVOS):
+- Stock 'Coherencia_Organizacional': Inicial = 0.8 (Unidades: dimensionless). Entrada: 'Tasa_de_Sintonizacion'. Salida: 'Tasa_de_Decoherencia'.
+- Stock 'Ruido_Entropico': Inicial = 0.2 (Unidades: dimensionless). Entrada: 'Generacion_de_Ruido'. Salida: 'Disipacion_de_Ruido'.
+- Stock 'Fortaleza_Cultura_Identidad': Inicial = 0.8 (Unidades: dimensionless). Salida: 'Erosion_de_la_Fortaleza'.
+
+2. SECTOR DE SINTONIZACIÓN E IDENTIDAD (SISTEMA 5):
+- Define la constante 'S5_Laser_Identidad' = 0.8 (Unidades: dimensionless)
+- Define la constante 'Coherencia_Base_Alineamiento' = 0.15 (Unidades: 1/Semana)
+- Define 'Firmeza_Coherencia_por_Identidad' = S5_Laser_Identidad * Fortaleza_Cultura_Identidad (Unidades: dimensionless)
+- Define 'Tasa_de_Sintonizacion' = S5_Laser_Identidad * (1 - Ruido_Entropico) * Coherencia_Base_Alineamiento (Unidades: 1/Semana)
+
+3. SECTOR DE DECOHERENCIA Y DISIPACIÓN DE RUIDO (SISTEMAS 1, 2 Y 3):
+- Define 'Brecha_de_Coherencia' = MAX(0, Firmeza_Coherencia_por_Identidad - Coherencia_Organizacional) (Unidades: dimensionless)
+- Define la constante 'Sensibilidad_al_KPI' = 2.0 (Unidades: 1/Semana)
+- Define 'S3_Intrusividad_Medicion' = Brecha_de_Coherencia * Sensibilidad_al_KPI (Unidades: 1/Semana)
+- Define la constante 'Factor_de_Acoplamiento' = 1.0 (Unidades: dimensionless)
+- Define 'S2_Burocratizacion_Coordinacion' = S3_Intrusividad_Medicion * Factor_de_Acoplamiento (Unidades: 1/Semana)
+- Define la constante 'Beta_Generacion_Entropia' = 0.2 (Unidades: dimensionless)
+- Define 'Generacion_de_Ruido' = S2_Burocratizacion_Coordinacion * Beta_Generacion_Entropia * (1 - Coherencia_Organizacional) (Unidades: 1/Semana)
+- Define la constante 'S2_Eficiencia_Coordinacion' = 0.1 (Unidades: 1/Semana)
+- Define 'Disipacion_de_Ruido' = S2_Eficiencia_Coordinacion * Coherencia_Organizacional * S5_Laser_Identidad (Unidades: 1/Semana)
+- Define la constante 'Gamma_Coeficiente_Disipativo' = 0.25 (Unidades: 1/Semana)
+- Define 'Tasa_de_Decoherencia' = Gamma_Coeficiente_Disipativo * Ruido_Entropico * Coherencia_Organizacional (Unidades: 1/Semana)
+
+4. SECTOR DE IMPACTO EN S1 Y EROSIÓN CULTURAL (LEY DE GOODHART):
+- Define 'Efecto_Goodhart_Simulacion_KPIs' = S3_Intrusividad_Medicion * (1 - Coherencia_Organizacional) (Unidades: 1/Semana)
+- Define la constante 'S1_Potencial_Creativo_Base' = 1.0 (Unidades: dimensionless)
+- Define la constante 'Factor_Atenuacion_Creativa' = 0.5 (Unidades: Semana)
+- Define 'S1_Potencial_Creativo' = MAX(0.01, S1_Potencial_Creativo_Base / (1 + Efecto_Goodhart_Simulacion_KPIs * Factor_Atenuacion_Creativa)) (Unidades: dimensionless)
+- Define la constante 'Factor_de_Desgaste_Cultural' = 0.05 (Unidades: dimensionless)
+- Define 'Erosion_de_la_Fortaleza' = Efecto_Goodhart_Simulacion_KPIs * Factor_de_Desgaste_Cultural * Fortaleza_Cultura_Identidad (Unidades: 1/Semana)
+
+Asegúrate de que no queden triángulos amarillos de advertencias de unidades en el lienzo. Corre la simulación a 52 semanas con RK4 e infórmame los valores finales de Coherencia_Organizacional y Ruido_Entropico." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Ahora verifico la estructura real construida (nunca asumo lo que el generador hizo).&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;p&gt;La estructura se construyó correctamente: 3 stocks no-negativos con primer orden de control (outflows multiplicativos del propio stock), 10 constantes y 11 variables auxiliares/flujos con las ecuaciones exactas solicitadas. Specs: RK4, dt=0.25, 0–52 Semanas. Análisis dimensional confirma consistencia en todas las ecuaciones (no debería haber triángulos de advertencia). Ahora ejecuto la simulación.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Construcción completada.&lt;/strong&gt; Resumen de lo que realmente quedó en el modelo (verificado con &lt;code&gt;get_current_model&lt;/code&gt;/&lt;code&gt;read_model_section&lt;/code&gt;):&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Specs:&lt;/strong&gt; RK4, dt=0.25, 0–52 Semanas. ✔ Coincide con lo solicitado.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Stocks (3):&lt;/strong&gt; Coherencia_Organizacional (0.8), Ruido_Entropico (0.2), Fortaleza_Cultura_Identidad (0.8) — todos dimensionless, con inflows/outflows exactamente como se pidió.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Constantes (10) y variables auxiliares/flujos (11):&lt;/strong&gt; todas las ecuaciones quedaron idénticas a las especificadas, incluyendo los &lt;code&gt;MAX(0, ...)&lt;/code&gt; en Brecha_de_Coherencia y &lt;code&gt;MAX(0.01, ... // ...)&lt;/code&gt; en S1_Potencial_Creativo (usando &lt;code&gt;//&lt;/code&gt; para división segura tal como corresponde).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Revisión dimensional:&lt;/strong&gt; verifiqué manualmente cada ecuación (dimensionless combinado con 1/Semana, Semana*1/Semana → dimensionless, etc.) — todas son consistentes. No debería haber triángulos de advertencia de unidades en el lienzo.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Resultado de la simulación (52 semanas, RK4) — y una alerta estructural importante&lt;/h3&gt;
+&lt;p&gt;Corrí el modelo e inspeccioné los datos numéricos reales (no asumidos):&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;t=0&lt;/th&gt;
+&lt;th&gt;t=52&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;140.58&lt;/strong&gt; (creciendo exponencialmente sin límite)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;0.2&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;-113.79&lt;/strong&gt; (fuertemente negativo)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Fortaleza_Cultura_Identidad&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;0.8 (sin cambio — ver nota abajo)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Crítica estructural — esto es físicamente inválido y debo señalarlo antes de seguir:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Ruido_Entropico se vuelve negativo&lt;/strong&gt;, algo imposible para un stock de &amp;quot;ruido entrópico&amp;quot; (dimensionless, se esperaría en [0,1] o al menos ≥0). La causa raíz: su outflow &lt;code&gt;Disipacion_de_Ruido = S2_Eficiencia_Coordinacion * Coherencia_Organizacional * S5_Laser_Identidad&lt;/code&gt; &lt;strong&gt;no depende de Ruido_Entropico mismo&lt;/strong&gt; — no hay control de primer orden real sobre esa salida (la salida sigue drenando aunque el stock ya sea cero o negativo).&lt;/li&gt;
+&lt;li&gt;Esto retroalimenta a &lt;code&gt;Tasa_de_Sintonizacion = ... * (1 - Ruido_Entropico) * ...&lt;/code&gt;: cuando Ruido_Entropico se vuelve negativo, el factor &lt;code&gt;(1 - Ruido_Entropico)&lt;/code&gt; se dispara por encima de 1, empujando a Coherencia_Organizacional a un crecimiento explosivo sin cota — otro resultado físicamente implausible para una variable &amp;quot;dimensionless&amp;quot; que se esperaría acotada (p.ej., en [0,1]).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Fortaleza_Cultura_Identidad&lt;/code&gt; se mantiene exactamente en 0.8 porque &lt;code&gt;Efecto_Goodhart_Simulacion_KPIs&lt;/code&gt; se mueve en conjunto con la explosión de Coherencia_Organizacional de forma que &lt;code&gt;Erosion_de_la_Fortaleza&lt;/code&gt; queda numéricamente insignificante en esta trayectoria — esto habría que revisar de nuevo una vez corregida la explosión.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Construí el modelo exactamente como especificaste (equations, unidades, inicializaciones), pero &lt;strong&gt;no puedo, según mis reglas de validación, reportar este comportamiento sin señalar que viola la no-negatividad física y la plausibilidad de comportamiento&lt;/strong&gt; (no se puede simplemente recortar con MIN/MAX; hay que corregir la estructura).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;¿Cómo quieres proceder?&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;(a) Dejar el modelo tal cual (quizás es intencional, para fines didácticos de mostrar la falla de &amp;quot;Ley de Goodhart&amp;quot; desbocada), y yo solo documento la limitación, o&lt;/li&gt;
+&lt;li&gt;(b) Que te proponga una corrección estructural (p.ej., agregar dependencia explícita de &lt;code&gt;Disipacion_de_Ruido&lt;/code&gt; sobre &lt;code&gt;Ruido_Entropico&lt;/code&gt;, o acotar &lt;code&gt;Coherencia_Organizacional&lt;/code&gt;/&lt;code&gt;Ruido_Entropico&lt;/code&gt; en [0,1] mediante términos logísticos) para que ambos stocks se mantengan físicamente válidos.&lt;/li&gt;
+&lt;/ul&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="proceder a la corrección estructural" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Corrección estructural aplicada.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Diagnóstico y fix:&lt;/strong&gt; El outflow &lt;code&gt;Disipacion_de_Ruido&lt;/code&gt; no dependía del propio stock &lt;code&gt;Ruido_Entropico&lt;/code&gt; — drenaba en función de &lt;code&gt;Coherencia_Organizacional&lt;/code&gt; únicamente, así que nada impedía que el stock cruzara cero y se volviera negativo (violando la condición de que un &amp;quot;ruido entrópico&amp;quot; dimensionless no puede ser negativo). Reformulé la ecuación para que sea proporcional al propio stock:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Disipacion_de_Ruido = S2_Eficiencia_Coordinacion * Coherencia_Organizacional * S5_Laser_Identidad * Ruido_Entropico
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Esto le da control de primer orden genuino: el flujo de salida se acerca a cero conforme el stock se acerca a cero, garantizando no-negatividad estructural (unidades siguen siendo consistentes: 1/Semana, sin cambios de unidades). Apliqué el cambio vía &lt;code&gt;edit_variables&lt;/code&gt; (no toqué el archivo directamente), y &lt;code&gt;get_current_model&lt;/code&gt; confirma el modelo validado sin errores ni advertencias.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Re-simulé (52 semanas, RK4)&lt;/strong&gt; e inspeccioné los datos numéricos reales:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;t=0&lt;/th&gt;
+&lt;th&gt;t=52&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;6.186&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;0.2&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;≈ 0.00000031&lt;/strong&gt; (decae monótonamente hacia 0, nunca negativo)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Fortaleza_Cultura_Identidad&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;0.8 (sin erosión apreciable en esta trayectoria)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Lectura del comportamiento:&lt;/strong&gt; con el ruido entrópico decayendo estructuralmente a cero (ya no hay drenaje espurio que lo empuje bajo cero), &lt;code&gt;Tasa_de_Sintonizacion&lt;/code&gt; se acerca a su valor máximo (&lt;code&gt;S5*Coherencia_Base_Alineamiento&lt;/code&gt;) y &lt;code&gt;Coherencia_Organizacional&lt;/code&gt; crece de forma suave y sostenida en vez de explotar exponencialmente. Nota: &lt;code&gt;Coherencia_Organizacional&lt;/code&gt; sigue sin un techo estructural (su inflow no depende de sí misma), por lo que continuará creciendo más allá de 1 en horizontes más largos — esto ya no es un problema de no-negatividad, pero si quieres que se comporte como una fracción acotada en [0,1] puedo añadir un término de saturación (p. ej. &lt;code&gt;(1 - Coherencia_Organizacional)&lt;/code&gt; en el inflow) en un siguiente paso.&lt;/p&gt;
+&lt;p&gt;¿Quieres que revise/acote también el crecimiento de &lt;code&gt;Coherencia_Organizacional&lt;/code&gt;, o seguimos con otra validación (por ejemplo, análisis LTM de las causas del comportamiento)?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="si revisa el crecimiento de coherencia organizacional" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Segunda corrección estructural aplicada.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Diagnóstico:&lt;/strong&gt; &lt;code&gt;Tasa_de_Sintonizacion&lt;/code&gt; (inflow de &lt;code&gt;Coherencia_Organizacional&lt;/code&gt;) no dependía del propio stock, así que nada frenaba su crecimiento — sin este freno, aun con &lt;code&gt;Ruido_Entropico&lt;/code&gt; ya acotado, &lt;code&gt;Coherencia_Organizacional&lt;/code&gt; seguía creciendo indefinidamente por encima de 1, lo cual no tiene sentido para una variable dimensionless que representa una fracción/nivel de coherencia con techo natural.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Fix (saturación logística):&lt;/strong&gt; agregué un término &lt;code&gt;(1 - Coherencia_Organizacional)&lt;/code&gt; al inflow, de modo que la sintonización se desacelera a medida que la coherencia se acerca a su techo de 1:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Tasa_de_Sintonizacion = S5_Laser_Identidad * (1 - Ruido_Entropico) * Coherencia_Base_Alineamiento * (1 - Coherencia_Organizacional)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Dimensionalmente sigue siendo consistente (el nuevo factor es dimensionless, unidades del flujo permanecen en 1/Semana). Apliqué el cambio vía &lt;code&gt;edit_variables&lt;/code&gt;, &lt;code&gt;get_current_model&lt;/code&gt; confirma el modelo validado sin errores/advertencias.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Re-simulé (52 semanas, RK4)&lt;/strong&gt; e inspeccioné los datos:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;t=0&lt;/th&gt;
+&lt;th&gt;t=52&lt;/th&gt;
+&lt;th&gt;Comportamiento&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.9735&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;cae levemente al inicio (~0.749 en semana 6, por el ruido inicial + decoherencia), luego se recupera y converge asintóticamente hacia 1 sin sobrepasarlo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;0.2&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.00552&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;decae monótonamente hacia 0, nunca negativo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Fortaleza_Cultura_Identidad&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;sin cambios (erosión sigue siendo insignificante en esta trayectoria)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Evaluación de credibilidad:&lt;/strong&gt; ambos stocks físicos ahora respetan sus límites naturales (Ruido_Entropico ≥ 0, Coherencia_Organizacional acotada asintóticamente en [algo, 1)) por control estructural de primer orden en ambos extremos — no se usó ningún MIN/MAX artificial sobre los stocks mismos. El patrón (caída inicial por shock de ruido, recuperación gradual, convergencia a estado casi-coherente) es una forma de comportamiento plausible tipo &amp;quot;goal-seeking con retraso&amp;quot; para este tipo de sistema.&lt;/p&gt;
+&lt;p&gt;¿Quieres que revisemos ahora la dinámica de &lt;code&gt;Fortaleza_Cultura_Identidad&lt;/code&gt; (se mantiene plana porque &lt;code&gt;Efecto_Goodhart_Simulacion_KPIs&lt;/code&gt; decae rápido junto con el ruido — podríamos probar un escenario con mayor &lt;code&gt;Sensibilidad_al_KPI&lt;/code&gt; o un shock inicial más fuerte para ver si la erosión cultural se manifiesta), o prefieres pasar a análisis LTM de loops / visualización?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="revisemos fortaleza cultural identidad" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Hallazgo: el mecanismo de erosión cultural está estructuralmente dormido bajo los parámetros/condiciones iniciales actuales.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Verifiqué la cascada completa con datos reales de la corrida (no supuestos):&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;Valor en toda la corrida (t=0 a 52)&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Firmeza_Coherencia_por_Identidad&lt;/td&gt;
+&lt;td&gt;constante en &lt;strong&gt;0.64&lt;/strong&gt; (= S5_Laser_Identidad 0.8 × Fortaleza_Cultura_Identidad 0.8)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;nunca baja de ~0.749 (mínimo en semana 6)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Brecha_de_Coherencia&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0 en todos los instantes&lt;/strong&gt; — porque &lt;code&gt;MAX(0, 0.64 − Coherencia_Organizacional)&lt;/code&gt; nunca es positivo, ya que Coherencia_Organizacional siempre está por encima de 0.64&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;S3_Intrusividad_Medicion&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Efecto_Goodhart_Simulacion_KPIs&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Erosion_de_la_Fortaleza&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Causa raíz:&lt;/strong&gt; con las condiciones iniciales dadas (Coherencia_Organizacional=0.8, Fortaleza_Cultura_Identidad=0.8, S5_Laser_Identidad=0.8), el &amp;quot;objetivo&amp;quot; de firmeza (0.64) siempre queda por debajo de la coherencia real — nunca se abre una brecha positiva. Como &lt;code&gt;Brecha_de_Coherencia&lt;/code&gt; usa &lt;code&gt;MAX(0, ...)&lt;/code&gt; (intencional, ya que una brecha negativa no dispara intrusividad), toda la cascada S3→S2→Goodhart→erosión queda en cero de forma permanente. Y como Fortaleza_Cultura_Identidad nunca se erosiona, el objetivo (0.64) tampoco baja — es un punto fijo auto-consistente sin retroalimentación activa.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Esto no es un error de unidades ni de no-negatividad (no requiere otro fix estructural)&lt;/strong&gt; — es un tema de que el escenario base es &amp;quot;benigno&amp;quot;: la organización nunca sobre-exige métricas porque la coherencia real ya satisface el objetivo. El mecanismo de Ley de Goodhart existe en la estructura, pero el régimen de parámetros actual nunca lo activa.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Para revisar realmente la dinámica de erosión cultural&lt;/strong&gt;, necesitamos un escenario donde la brecha se abra — por ejemplo:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Bajar la condición inicial de Coherencia_Organizacional (p. ej., a 0.5) para simular una organización que arranca desalineada, o&lt;/li&gt;
+&lt;li&gt;Subir S5_Laser_Identidad o el objetivo de firmeza para que exija más coherencia de la que existe, o&lt;/li&gt;
+&lt;li&gt;Introducir un shock inicial de Ruido_Entropico más fuerte que deprima Coherencia_Organizacional por debajo de 0.64.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;¿Quieres que pruebe alguno de estos escenarios (puedo cambiar solo el valor inicial de Coherencia_Organizacional o de S5_Laser_Identidad, sin tocar la estructura) para ver si el ciclo de Goodhart y la erosión de Fortaleza_Cultura_Identidad se activan como se esperaba en la narrativa del modelo?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="si prueba escenarios alternativos" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Escenario alternativo probado: Coherencia_Organizacional inicial reducida a 0.5 (desde 0.8).&lt;/strong&gt; Con esto se abre una brecha positiva de coherencia y el mecanismo de intrusividad/Goodhart se activa. Datos reales de la corrida:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;t=0&lt;/th&gt;
+&lt;th&gt;Pico&lt;/th&gt;
+&lt;th&gt;t=52&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;0.5&lt;/td&gt;
+&lt;td&gt;— (crece monótono)&lt;/td&gt;
+&lt;td&gt;0.926&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Brecha_de_Coherencia&lt;/td&gt;
+&lt;td&gt;0.14&lt;/td&gt;
+&lt;td&gt;0.14 (t=0)&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0&lt;/strong&gt; (se cierra ≈ semana 16)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;S3_Intrusividad_Medicion&lt;/td&gt;
+&lt;td&gt;0.28&lt;/td&gt;
+&lt;td&gt;0.28 (t=0)&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Efecto_Goodhart_Simulacion_KPIs&lt;/td&gt;
+&lt;td&gt;0.14&lt;/td&gt;
+&lt;td&gt;0.14 (t=0)&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Erosion_de_la_Fortaleza&lt;/td&gt;
+&lt;td&gt;0.0056&lt;/td&gt;
+&lt;td&gt;0.0056 (t=0)&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Fortaleza_Cultura_Identidad&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;— (decae)&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.7722&lt;/strong&gt; (se estabiliza desde semana ≈16, ya no sigue cayendo)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;S1_Potencial_Creativo&lt;/td&gt;
+&lt;td&gt;0.935&lt;/td&gt;
+&lt;td&gt;— (dip)&lt;/td&gt;
+&lt;td&gt;1.0 (se recupera totalmente)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;0.2&lt;/td&gt;
+&lt;td&gt;0.239 (semana ≈6)&lt;/td&gt;
+&lt;td&gt;0.0181&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Lectura del comportamiento (sin invocar análisis de loops, solo trayectorias):&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Al arrancar desalineada (0.5 &amp;lt; objetivo de firmeza 0.64), la organización dispara intrusividad de medición (S3=0.28) y el efecto Goodhart (0.14) desde el primer instante.&lt;/li&gt;
+&lt;li&gt;Esto erosiona &lt;code&gt;Fortaleza_Cultura_Identidad&lt;/code&gt; mientras la brecha permanece abierta — pero solo durante esa ventana: la erosión cae junto con la brecha y se &lt;strong&gt;detiene por completo&lt;/strong&gt; (queda en 0) una vez que &lt;code&gt;Coherencia_Organizacional&lt;/code&gt; alcanza al objetivo, alrededor de la semana 16.&lt;/li&gt;
+&lt;li&gt;El resultado es una &lt;strong&gt;erosión permanente pero acotada&lt;/strong&gt;: Fortaleza_Cultura_Identidad pierde ~2.8 puntos porcentuales (0.8→0.772) y luego se estabiliza — no hay erosión indefinida ni colapso.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;S1_Potencial_Creativo&lt;/code&gt; sufre una compresión transitoria (mínimo ≈0.935) durante la fase de medición intrusiva, y se recupera a 1.0 en cuanto el efecto Goodhart se apaga.&lt;/li&gt;
+&lt;li&gt;Todos los stocks permanecen no-negativos y acotados durante todo el horizonte — el fix estructural de las dos correcciones anteriores sigue sosteniendo la validez física del modelo incluso en este escenario más exigente.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Este resultado confirma que el mecanismo de Ley de Goodhart / erosión cultural &lt;strong&gt;sí está correctamente implementado en la estructura&lt;/strong&gt; — simplemente estaba dormido bajo las condiciones iniciales originales (0.8/0.8/0.8), y se activa de forma coherente (auto-limitada, no runaway) cuando existe una brecha real de coherencia al inicio.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;¿Cómo quieres proceder?&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;¿Dejamos este escenario (Coherencia_Organizacional inicial = 0.5) como el nuevo caso base del modelo?&lt;/li&gt;
+&lt;li&gt;¿O revertimos a 0.8 (el valor original que pediste) y este análisis queda solo como una prueba de sensibilidad documentada?&lt;/li&gt;
+&lt;li&gt;¿Quieres que además pruebe un tercer escenario (p. ej. una &lt;code&gt;Sensibilidad_al_KPI&lt;/code&gt; mayor) para ver si la erosión cultural se vuelve más severa?&lt;/li&gt;
+&lt;/ul&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="prueba escenarios límite y promedio" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Pruebas de escenarios completadas&lt;/strong&gt; (variando el valor inicial de Coherencia_Organizacional; todo lo demás igual). Restauré el modelo al valor original (0.8) al final para no dejar cambios permanentes sin tu confirmación.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Escenario&lt;/th&gt;
+&lt;th&gt;Coh. inicial&lt;/th&gt;
+&lt;th&gt;Coh(52)&lt;/th&gt;
+&lt;th&gt;Ruido(52)&lt;/th&gt;
+&lt;th&gt;Fortaleza(52)&lt;/th&gt;
+&lt;th&gt;S1_Potencial(52)&lt;/th&gt;
+&lt;th&gt;Comportamiento&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Límite bajo&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;0.1&lt;/td&gt;
+&lt;td&gt;~0 (colapsa)&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;5.686 y sigue subiendo&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;0.197 (sigue cayendo)&lt;/td&gt;
+&lt;td&gt;0.864 (oscila)&lt;/td&gt;
+&lt;td&gt;⚠️ &lt;strong&gt;Diverge&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Promedio&lt;/td&gt;
+&lt;td&gt;0.45&lt;/td&gt;
+&lt;td&gt;0.581&lt;/td&gt;
+&lt;td&gt;0.206 (acotado, pico 0.325)&lt;/td&gt;
+&lt;td&gt;0.681 (se estabiliza)&lt;/td&gt;
+&lt;td&gt;1.0 (se recupera)&lt;/td&gt;
+&lt;td&gt;Estable, plausible&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Límite alto&lt;/td&gt;
+&lt;td&gt;1.0&lt;/td&gt;
+&lt;td&gt;0.977&lt;/td&gt;
+&lt;td&gt;0.0047 (decae a 0)&lt;/td&gt;
+&lt;td&gt;0.8 (sin cambio)&lt;/td&gt;
+&lt;td&gt;1.0&lt;/td&gt;
+&lt;td&gt;Estable, sin brecha&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Hallazgo crítico en el escenario límite bajo (0.1):&lt;/strong&gt; aquí se rompe la validez física de nuevo. Con Coherencia_Organizacional partiendo muy baja, &lt;code&gt;Tasa_de_Decoherencia&lt;/code&gt; (proporcional a Ruido×Coherencia) inicialmente la empuja aún más hacia 0. Al colapsar Coherencia_Organizacional (~10⁻¹⁹ hacia el final), &lt;code&gt;Disipacion_de_Ruido&lt;/code&gt; — que depende multiplicativamente de Coherencia_Organizacional — también colapsa a casi cero, eliminando el único freno de Ruido_Entropico. Sin ese freno, &lt;code&gt;Generacion_de_Ruido&lt;/code&gt; sigue alimentando el stock sin límite: Ruido_Entropico pasa de 0.2 a 5.69 y &lt;strong&gt;sigue creciendo sin señales de estabilizarse&lt;/strong&gt; al final de las 52 semanas.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Causa raíz:&lt;/strong&gt; a diferencia de Coherencia_Organizacional (que ya tiene un techo estructural vía el término &lt;code&gt;(1 - Coherencia_Organizacional)&lt;/code&gt; que agregamos), &lt;code&gt;Generacion_de_Ruido&lt;/code&gt; no tiene ningún término de saturación propio — su único freno es indirecto (vía Coherencia_Organizacional), y ese freno desaparece precisamente en el escenario donde más se necesita.&lt;/p&gt;
+&lt;p&gt;Esto es coherente con las reglas de validación: un stock dimensionless como Ruido_Entropico no debería crecer sin límite; necesita su propio techo estructural, no solo uno indirecto.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;¿Quieres que aplique un fix estructural análogo al de Coherencia_Organizacional&lt;/strong&gt; — por ejemplo, agregar un término de saturación &lt;code&gt;(1 - Ruido_Entropico)&lt;/code&gt; a &lt;code&gt;Generacion_de_Ruido&lt;/code&gt; para que también tenga un techo natural en 1 — y luego vuelva a correr el escenario límite bajo (0.1) para confirmar que ya no diverge?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="aplica el fix" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Ahora reconfirmo el fix corriendo el escenario límite bajo (0.1) que había divergido, antes de restaurar la línea base.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Fix confirmado — el escenario límite bajo (0.1) ya no diverge.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Reejecuté runId 10 con Coherencia_Organizacional inicial = 0.1 tras el fix:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;t=0&lt;/th&gt;
+&lt;th&gt;t=52 (antes del fix)&lt;/th&gt;
+&lt;th&gt;t=52 (después del fix)&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;0.2&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;5.686 y subiendo sin límite&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.911&lt;/strong&gt; (se acerca asintóticamente a su techo de 1, sin divergir)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;0.1&lt;/td&gt;
+&lt;td&gt;~10⁻¹⁹ (colapso numérico)&lt;/td&gt;
+&lt;td&gt;0.051 (declina suavemente, se mantiene positiva)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Fortaleza_Cultura_Identidad&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;0.197 (seguía cayendo)&lt;/td&gt;
+&lt;td&gt;0.283 (erosión sostenida pero acotada, sin signos de crecer sin control)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;S1_Potencial_Creativo&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;0.864 (oscilando)&lt;/td&gt;
+&lt;td&gt;0.857 (estable, acotado en [0,1])&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;Generacion_de_Ruido&lt;/code&gt; ahora incorpora el término &lt;code&gt;(1 - Ruido_Entropico)&lt;/code&gt;, dándole a Ruido_Entropico un techo estructural propio (ya no depende únicamente de que Coherencia_Organizacional se mantenga alta). Confirmé con &lt;code&gt;get_current_model&lt;/code&gt; que el modelo sigue validado sin errores ni advertencias de unidades tras el cambio.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Interpretación:&lt;/strong&gt; este escenario extremo (organización que arranca casi totalmente desalineada) ahora muestra un comportamiento físicamente coherente y severo pero plausible: el ruido entrópico sube y se estabiliza cerca de su techo (0.91), la coherencia organizacional queda deprimida y decayendo lentamente, y la erosión cultural es sostenida (Fortaleza sigue cayendo, aún no se estabiliza en la ventana de 52 semanas) — a diferencia de antes, donde el sistema explotaba numéricamente sin sentido físico.&lt;/p&gt;
+&lt;p&gt;Restauro ahora el valor inicial de Coherencia_Organizacional a &lt;strong&gt;0.8&lt;/strong&gt; (la especificación original) como estado final del modelo.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Modelo restaurado a la línea base oficial (Coherencia_Organizacional inicial = 0.8) con ambos fixes estructurales activos.&lt;/strong&gt; Confirmé que los resultados de la línea base son prácticamente idénticos a los de antes del segundo fix (como se esperaba, ya que en este régimen Ruido_Entropico se mantiene bajo, por lo que el nuevo término de saturación &lt;code&gt;(1-Ruido_Entropico)&lt;/code&gt; apenas influye):&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;t=0&lt;/th&gt;
+&lt;th&gt;t=52&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Coherencia_Organizacional&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;0.9735&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;0.2&lt;/td&gt;
+&lt;td&gt;0.00552&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Fortaleza_Cultura_Identidad&lt;/td&gt;
+&lt;td&gt;0.8&lt;/td&gt;
+&lt;td&gt;0.8 (sin cambio)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Estado actual del modelo — resumen de las tres correcciones estructurales aplicadas en esta sesión:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;Disipacion_de_Ruido&lt;/code&gt; ahora es proporcional a &lt;code&gt;Ruido_Entropico&lt;/code&gt; (control de primer orden, evita negatividad).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Tasa_de_Sintonizacion&lt;/code&gt; incluye &lt;code&gt;(1 - Coherencia_Organizacional)&lt;/code&gt; (techo de saturación, evita crecimiento sin límite).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Generacion_de_Ruido&lt;/code&gt; incluye &lt;code&gt;(1 - Ruido_Entropico)&lt;/code&gt; (techo de saturación, evita crecimiento sin límite en escenarios extremos de baja coherencia inicial).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Con esto, tanto Coherencia_Organizacional como Ruido_Entropico tienen ahora control estructural completo en ambos extremos (piso en 0, techo en 1), verificado bajo condiciones límite (0.1 y 1.0) y promedio (0.45), sin usar ningún MIN/MAX artificial sobre los stocks mismos.&lt;/p&gt;
+&lt;p&gt;¿Qué quieres hacer a continuación — revisar el análisis de loops que importan (LTM) para entender qué mecanismo domina el comportamiento en cada fase, generar una visualización comparativa de los escenarios, o algo más?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="realiza el análisis de loops" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Ahora consulto a Seldon (análisis experto SD de las loops) usando esta información recién obtenida.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Análisis de Loops (LTM) — corrida base (runId 11, 52 semanas, RK4)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Con &lt;code&gt;get_feedback_information&lt;/code&gt; ya cargado para esta corrida, esta es la estructura de retroalimentación identificada y su evolución:&lt;/p&gt;
+&lt;h3&gt;Loops identificados&lt;/h3&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Loop&lt;/th&gt;
+&lt;th&gt;Polaridad&lt;/th&gt;
+&lt;th&gt;Variables clave&lt;/th&gt;
+&lt;th&gt;Efecto&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;B1&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Balanceador&lt;/td&gt;
+&lt;td&gt;Coherencia_Organizacional → Tasa_de_Sintonizacion&lt;/td&gt;
+&lt;td&gt;Frena el crecimiento de la coherencia a medida que se acerca a su techo (el término de saturación que agregamos)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;B2&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Balanceador&lt;/td&gt;
+&lt;td&gt;Ruido_Entropico → Disipacion_de_Ruido&lt;/td&gt;
+&lt;td&gt;Control de primer orden: disipa el ruido de forma proporcional a su propio nivel (el fix que agregamos)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;B3&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Balanceador&lt;/td&gt;
+&lt;td&gt;Coherencia_Organizacional → Tasa_de_Decoherencia&lt;/td&gt;
+&lt;td&gt;Pérdida de coherencia proporcional a la coherencia acumulada&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;R1&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Reforzador&lt;/td&gt;
+&lt;td&gt;Ruido_Entropico → Tasa_de_Decoherencia → Coherencia_Organizacional → Disipacion_de_Ruido → Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;Ciclo de &amp;quot;degradación de capacidad&amp;quot;: más ruido erosiona coherencia, lo cual reduce la capacidad de disipar ruido&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;R2&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Reforzador&lt;/td&gt;
+&lt;td&gt;Ruido_Entropico → Tasa_de_Sintonizacion → Coherencia_Organizacional → Disipacion_de_Ruido → Ruido_Entropico&lt;/td&gt;
+&lt;td&gt;Ciclo de &amp;quot;bloqueo de sintonización&amp;quot;: el ruido inhibe la sintonización, lo que retroalimenta la coherencia y su capacidad de disipar ruido&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3&gt;Dominancia a lo largo del tiempo (tres fases)&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Semanas 0–10.5 — domina B2:&lt;/strong&gt; con el ruido inicial en 0.2, el loop balanceador de disipación de ruido (B2) es el motor principal. Esto explica la &lt;strong&gt;caída inicial de Coherencia_Organizacional&lt;/strong&gt; (0.8 → ~0.75 hacia la semana 6): la tasa de decoherencia (alimentada por el ruido aún alto) supera temporalmente a la sintonización.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Semanas 10.5–16.75 — co-dominancia B2/B1:&lt;/strong&gt; el ruido cae rápido, la sintonización empieza a superar a la decoherencia, y la coherencia inicia su recuperación. El sistema reparte su &amp;quot;esfuerzo&amp;quot; entre terminar de disipar el ruido remanente (B2) y avanzar hacia la meta de coherencia (B1).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Semanas 16.75–52 — domina B1:&lt;/strong&gt; con el ruido ya casi nulo (&amp;lt;0.01), los loops asociados al ruido pierden relevancia y el comportamiento pasa a ser gobernado por B1 (saturación de sintonización), guiando a Coherencia_Organizacional suavemente hacia ~0.97.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;Nota importante:&lt;/strong&gt; en esta corrida base (0.8/0.2/0.8), los loops reforzadores R1 y R2 (los que en escenarios más severos serían responsables de un colapso acelerado tipo &amp;quot;espiral de ruido&amp;quot;) permanecen subordinados frente a los balanceadores durante todo el horizonte — consistente con que la brecha de coherencia nunca se abre (como vimos en el análisis anterior) y el mecanismo de Ley de Goodhart nunca se activa en este escenario.&lt;/p&gt;
+&lt;p&gt;¿Quieres que corra este mismo análisis LTM sobre el escenario límite bajo (Coherencia_Organizacional inicial = 0.1) para ver si ahí R1/R2 sí llegan a dominar, o prefieres una narrativa LTM más detallada (&lt;code&gt;generate_ltm_narrative&lt;/code&gt;) o un diagrama causal de estos loops?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="si realiza el LTm para el escenario límite bajo" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Ahora restauro el modelo a su línea base oficial (Coherencia_Organizacional = 0.8) tras completar el análisis LTM del escenario límite.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;p&gt;&lt;strong&gt;Análisis LTM del escenario límite bajo (runId 12, Coherencia_Organizacional inicial = 0.1) completado.&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;Hallazgos clave&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Semanas 0–14 — dominan balanceadores B2 y B3.&lt;/strong&gt; El ruido y la erosión cultural (que rebaja la meta de coherencia) controlan la fase inicial, explicando el breve repunte de Coherencia_Organizacional (0.1 → ~0.27 en semana 6) antes de que el sistema empiece a deteriorarse.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Semanas 14.0–23.75 — dominancia total de un bloque reforzador (R1–R6).&lt;/strong&gt; Aquí es donde el sistema entra en una &lt;strong&gt;espiral de degradación autoalimentada&lt;/strong&gt;: la brecha de coherencia dispara la intrusividad de medición (S3) → burocratización de S2 → más ruido entrópico → asfixia de la sintonización (S5) → más pérdida de coherencia → vuelve a alimentar la intrusividad. Esta es exactamente la ventana temporal donde la corrida muestra la caída sostenida de Coherencia_Organizacional y el ascenso continuo de Ruido_Entropico.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Semanas 24–52 — vuelven a dominar los balanceadores (B1, B2, B3).&lt;/strong&gt; Una vez que el sistema ya colapsó hacia sus límites físicos (coherencia ~0.05, ruido ~0.91), los balanceadores estructurales que agregamos (los techos de saturación) toman el control de nuevo — pero ahora para &lt;strong&gt;estabilizar el sistema en un estado degradado&lt;/strong&gt;, no en uno saludable.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;Comparación con la corrida base (runId 11)&lt;/h3&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;Corrida base (Coh. inicial=0.8)&lt;/th&gt;
+&lt;th&gt;Escenario límite bajo (Coh. inicial=0.1)&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Dominancia&lt;/td&gt;
+&lt;td&gt;Balanceadores (B1/B2/B3) durante &lt;strong&gt;todo&lt;/strong&gt; el horizonte&lt;/td&gt;
+&lt;td&gt;Balanceadores → &lt;strong&gt;bloque reforzador (R1–R6) domina semanas 14–24&lt;/strong&gt; → balanceadores de nuevo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Mecanismo activo&lt;/td&gt;
+&lt;td&gt;Ninguna brecha de coherencia se abre; S3/Goodhart nunca se disparan&lt;/td&gt;
+&lt;td&gt;La brecha se abre desde el inicio, activa toda la cascada S3→S2→Goodhart→erosión&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Resultado final&lt;/td&gt;
+&lt;td&gt;Coherencia converge a ~0.97, cultura intacta&lt;/td&gt;
+&lt;td&gt;Colapso hacia un estado degradado estable (coherencia ~0.05, cultura erosionada a ~0.28)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Conclusión estructural:&lt;/strong&gt; esto confirma que el modelo tiene &lt;strong&gt;dos regímenes de comportamiento cualitativamente distintos&lt;/strong&gt; gobernados por si la brecha de coherencia inicial es positiva o no — un ejemplo claro de cómo la misma estructura de loops puede producir una trayectoria &amp;quot;saludable&amp;quot; o una &amp;quot;espiral de colapso&amp;quot; dependiendo únicamente de las condiciones iniciales, sin que haya ningún cambio paramétrico de por medio.&lt;/p&gt;
+&lt;p&gt;He restaurado el modelo a su línea base oficial (Coherencia_Organizacional = 0.8, runId 13). ¿Quieres que genere una narrativa LTM más detallada (&lt;code&gt;generate_ltm_narrative&lt;/code&gt;), un diagrama causal de estos loops (balanceadores vs. reforzadores), o una visualización comparando ambos escenarios?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="genera el cld de los loops" is_thinking="false"/>
+			<message type="agent_text" content="Merlin (Claude) — What can I do for you today?" is_thinking="false" agent_name="Merlin"/>
+		</agentic_log>
+		<log>{This model was created or analyzed by a newer version of the software using an interactive agent:7Tkh8MZ8fal3Mn8ffH+9gAqQXB22gGpdX29n9rAswF98Dwqit8lw5mhoN/+kHElOjjqCr3uf2uuMfNNNUQUfAQ==}
+</log>
+	</ai_information>
+	<sim_specs isee:sim_duration="1.5" isee:run_prefix="Run" isee:simulation_delay="0.0288462" isee:restore_on_start="false" method="RK4" time_units="Weeks" isee:instantaneous_flows="false" isee:ignore_module_errors="false" isee:strict_units="true" isee:loop_scores="true" isee:loop_exhaustive_allowed="1000">
+		<start>0</start>
+		<stop>52</stop>
+		<dt>0.25</dt>
+	</sim_specs>
+	<isee:prefs saved_runs="5" keep="false" show_module_prefix="true" live_update_on_drag="true" show_restore_buttons="false" layer="model" isee:design="Deluxe Prev-Next Blue Green Pastel" isee:design_custom="false" interface_scale_ui="true" interface_max_page_width="10000" interface_max_page_height="10000" interface_min_page_width="0" interface_min_page_height="0" rifp="true">
+		<isee:tag_styles>
+			<isee:tag_style tag="Interface"/>
+			<isee:tag_style tag="Output"/>
+			<isee:tag_style tag="Parameter"/>
+			<isee:tag_style tag="Policy"/>
+		</isee:tag_styles>
+	</isee:prefs>
+	<isee:multiplayer_settings include_chat="true" allow_observers="false" advance_time_increment="1" max_advance_time_in_ms="0" model_stops_when_players_drop="false" observer_start_page="home_page" enabled="false"/>
+	<isee:time_formats default_format="Builtin">
+		<isee:time_format name="Builtin" type="adaptive"/>
+	</isee:time_formats>
+	<isee:number_format_extenders/>
+	<default_format/>
+	<model_units>
+		<unit name="Dimensionless">
+			<eqn>1</eqn>
+			<alias>dmnl</alias>
+			<alias>unitless</alias>
+			<alias>fraction</alias>
+		</unit>
+		<unit name="Weeks">
+			<eqn/>
+			<alias>wk</alias>
+			<alias>week</alias>
+		</unit>
+	</model_units>
+	<model>
+		<variables>
+			<aux name="s5 laser identidad" ai_state="C">
+				<doc>Constante que representa el enfoque y la fuerza de la directiva o identidad del Sistema 5.</doc>
+				<eqn>0.8</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="coherencia base alineamiento" ai_state="C">
+				<doc>Fraccion base de alineamiento de coherencia por unidad de tiempo.</doc>
+				<eqn>0.15</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="sensibilidad al kpi" ai_state="C">
+				<doc>Factor que determina con que fuerza reacciona la medicion de S3 ante una brecha de coherencia.</doc>
+				<eqn>2.0</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="factor de acoplamiento" ai_state="C">
+				<doc>Coeficiente que acopla la intrusividad de medicion con la burocratizacion de S2.</doc>
+				<eqn>1.0</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="beta generacion entropia" ai_state="C">
+				<doc>Factor que determina el ruido generado por cada unidad de burocratizacion de coordinacion.</doc>
+				<eqn>0.2</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="s2 eficiencia coordinacion" ai_state="C">
+				<doc>Eficacia del S2 para disipar el ruido entropico y coordinar actividades.</doc>
+				<eqn>0.1</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="gamma coeficiente disipativo" ai_state="C">
+				<doc>Fraccion de decoherencia provocada directamente por la presencia de ruido entropico.</doc>
+				<eqn>0.25</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="s1 potencial creativo base" ai_state="C">
+				<doc>El nivel base de potencial creativo y autonomia de las unidades operativas (S1).</doc>
+				<eqn>1.0</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="factor atenuacion creativa" ai_state="C">
+				<doc>Constante de tiempo que determina la sensibilidad del potencial creativo ante la presion de metricas.</doc>
+				<eqn>0.5</eqn>
+				<units>Week</units>
+			</aux>
+			<aux name="factor de desgaste cultural" ai_state="C">
+				<doc>Constante que determina la velocidad con que el efecto Goodhart desgasta la fortaleza cultural.</doc>
+				<eqn>0.05</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="firmeza coherencia por identidad" ai_state="C">
+				<doc>La meta u objetivo de coherencia determinado por la fuerza de S5 y la cultura.</doc>
+				<eqn>s5_laser_identidad * Fortaleza_Cultura_Identidad</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="brecha de coherencia" ai_state="C">
+				<doc>Diferencia entre la firmeza requerida y la coherencia real del sistema.</doc>
+				<eqn>MAX(0, firmeza_coherencia_por_identidad - Coherencia_Organizacional)</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="s3 intrusividad medicion" ai_state="C">
+				<doc>Nivel de monitoreo coercitivo e intrusivo desplegado por S3 para intentar controlar la desviacion.</doc>
+				<eqn>brecha_de_coherencia * sensibilidad_al_kpi</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="s2 burocratizacion coordinacion" ai_state="C">
+				<doc>Impacto de las metricas coercitivas en la rigidez de los procesos de coordinacion de S2.</doc>
+				<eqn>s3_intrusividad_medicion * factor_de_acoplamiento</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="efecto goodhart simulacion kpis" ai_state="C">
+				<doc>La distorsion generada cuando los indicadores sustituyen a los objetivos reales, acentuada por la falta de coherencia real.</doc>
+				<eqn>s3_intrusividad_medicion * (1 - Coherencia_Organizacional)</eqn>
+				<units>1/Week</units>
+			</aux>
+			<aux name="s1 potencial creativo" ai_state="C">
+				<doc>El potencial creativo y operativo restante de S1, el cual es asfixiado por el efecto Goodhart.</doc>
+				<eqn>MAX(0.01, s1_potencial_creativo_base // (1 + efecto_goodhart_simulacion_kpis * factor_atenuacion_creativa))</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<flow name="tasa de sintonizacion" ai_state="C">
+				<doc>Flujo de entrada que incrementa la coherencia organizacional impulsado por S5 y mitigado por el ruido. Se agrega un termino de saturacion (1 - Coherencia_Organizacional) para que la sintonizacion se desacelere conforme la coherencia se aproxima a su techo natural de 1 (fraccion dimensionless acotada), evitando crecimiento no acotado.</doc>
+				<eqn>s5_laser_identidad * (1 - Ruido_Entropico) * coherencia_base_alineamiento * (1 - Coherencia_Organizacional)</eqn>
+				<non_negative/>
+				<units>1/Week</units>
+			</flow>
+			<flow name="generacion de ruido" ai_state="C">
+				<doc>Generacion de entropia impulsada por la burocracia y agravada por la falta de coherencia. Se agrega un termino de saturacion (1 - Ruido_Entropico) para que la generacion se desacelere conforme el ruido se aproxima a su techo natural de 1, dandole a Ruido_Entropico un techo estructural propio (independiente de Coherencia_Organizacional) y evitando crecimiento no acotado en escenarios extremos.</doc>
+				<eqn>s2_burocratizacion_coordinacion * beta_generacion_entropia * (1 - Coherencia_Organizacional) * (1 - Ruido_Entropico)</eqn>
+				<non_negative/>
+				<units>1/Week</units>
+			</flow>
+			<flow name="disipacion de ruido" ai_state="C">
+				<doc>Flujo de salida que reduce el ruido entropico de forma proporcional al propio nivel de ruido (control de primer orden), impulsado por la sintonizacion organizacional y la coordinacion. Al ser proporcional a Ruido_Entropico, el flujo se aproxima a cero cuando el stock se aproxima a cero, garantizando no-negatividad estructural.</doc>
+				<eqn>s2_eficiencia_coordinacion * Coherencia_Organizacional * s5_laser_identidad * Ruido_Entropico</eqn>
+				<non_negative/>
+				<units>1/Week</units>
+			</flow>
+			<flow name="tasa de decoherencia" ai_state="C">
+				<doc>Perdida de coherencia proporcional a los niveles de ruido y la coherencia existente.</doc>
+				<eqn>gamma_coeficiente_disipativo * Ruido_Entropico * Coherencia_Organizacional</eqn>
+				<non_negative/>
+				<units>1/Week</units>
+			</flow>
+			<flow name="erosion de la fortaleza" ai_state="C">
+				<doc>La perdida de fortaleza de la cultura corporativa debido a la sobre-exigencia de metricas.</doc>
+				<eqn>efecto_goodhart_simulacion_kpis * factor_de_desgaste_cultural * Fortaleza_Cultura_Identidad</eqn>
+				<non_negative/>
+				<units>1/Week</units>
+			</flow>
+			<stock name="Coherencia Organizacional" ai_state="C">
+				<doc>Nivel de coherencia general de la organizacion que representa el alineamiento de sus sistemas. Se sintoniza gracias al Sistema 5 y se degrada por el ruido entropico. Valor inicial restaurado a la especificacion original (0.8) como linea base tras completar el analisis LTM comparativo entre escenarios.</doc>
+				<eqn>0.8</eqn>
+				<inflow>tasa_de_sintonizacion</inflow>
+				<outflow>tasa_de_decoherencia</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<stock name="Ruido Entropico" ai_state="C">
+				<doc>Ruido entropico acumulado en la organizacion que degrada la coherencia de sus operaciones e interfiere con la sintonizacion.</doc>
+				<eqn>0.2</eqn>
+				<inflow>generacion_de_ruido</inflow>
+				<outflow>disipacion_de_ruido</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<stock name="Fortaleza Cultura Identidad" ai_state="C">
+				<doc>La robustez de la cultura y la identidad organizacional. Se degrada por la presion de metricas intrusivas y el efecto Goodhart.</doc>
+				<eqn>0.8</eqn>
+				<outflow>erosion_de_la_fortaleza</outflow>
+				<units>dimensionless</units>
+			</stock>
+		</variables>
+		<views>
+			<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+				<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+				<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+				<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+					<isee:series_styles>
+						<isee:series_style color="blue" thickness="1"/>
+						<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF7F00" thickness="1"/>
+						<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF007F" thickness="1"/>
+						<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#C8C8C8" thickness="1"/>
+					</isee:series_styles>
+				</graph>
+				<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				<button color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595"/>
+				<isee:annotation color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595" popup_corner_radius="0" popup_background_color="#FFFECF"/>
+				<slider color="#0075FF" background="#E0E0E0" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" vertical="false" isee:fancy_appearance="false" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:stacked_container color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="0" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:dual_slider color="#66CC66" background="silver" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:sim_speed_slider color="black" background="white"/>
+				<isee:time_slider color="#E95F74" background="silver"/>
+				<isee:pie_input color="black" background="white" font_size="12pt" legend_position="bottom" isee:transparent="false"/>
+				<knob color="#66CC66" background="#E0E0E0" font_size="12pt" label_side="bottom" wrap_title="true"/>
+				<numeric_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<isee:dropdown_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<switch color="black" background="#E0E0E0" font_size="12pt" label_side="top" wrap_title="true" isee:appearance="switch" isee:on_color="green"/>
+				<options color="black" background="white" appearance="radio-buttons" arrangement="vertical"/>
+				<graphical_input color="black" background="#E0E0E0" font_size="12pt" isee:show_hover_tip="true"/>
+				<group_input color="black" background="#E0E0E0" font_size="12pt"/>
+				<lamp color="black" background="white" font_size="9pt"/>
+				<gauge color="black" background="white" font_size="9pt" needle_color="#F09F72" bar_color="#EEEEEE" bar_progress_color="black" appearance="radial" num_major_ticks="11" num_minor_ticks="1" show_numeric_value="true"/>
+				<isee:spatial_map color="black" background="white" font_size="12pt"/>
+				<isee:animation_object color="black" background="white" font_size="12pt"/>
+				<isee:navigation_widget color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="6" appearance="tabs" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:shape color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid" opacity="1" transparent_background="true" corner_radius="1"/>
+				<isee:selector color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:iframe color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid"/>
+				<isee:financial_table color="black" background="#E0E0E0" text_align="right" font_size="12pt" hide_border="false" auto_fit="true" first_column_width="250" other_column_width="100" header_font_style="normal" header_font_weight="bold" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="14pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+			</style>
+			<view isee:show_pages="false" background="white" page_width="792" page_height="612" isee:page_cols="2" isee:page_rows="5" isee:scroll_x="341" isee:scroll_y="109" isee:popup_graphs_are_comparative="true" isee:enable_non_negative_highlights="false" type="stock_flow">
+				<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+					<stock color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="45" height="35"/>
+					</stock>
+					<flow color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="circle" radius="18"/>
+					</flow>
+					<isee:placeholder color="#228B22" background="white" font_color="#228B22" font_size="9pt" label_side="bottom"/>
+					<module color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="55" height="45"/>
+					</module>
+					<aux color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="circle" radius="18"/>
+					</aux>
+					<group color="red" background="white" font_color="red" font_size="9pt"/>
+					<connector color="#FF007F" background="white" font_color="#FF007F" font_size="9pt" isee:thickness="1"/>
+					<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+					<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+					<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+					<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+						<isee:series_styles>
+							<isee:series_style color="blue" thickness="1"/>
+							<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF7F00" thickness="1"/>
+							<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF007F" thickness="1"/>
+							<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#C8C8C8" thickness="1"/>
+						</isee:series_styles>
+					</graph>
+					<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				</style>
+				<aux x="474" y="815.5" name="s5 laser identidad"/>
+				<aux x="580.75" y="815.5" name="coherencia base alineamiento"/>
+				<aux x="350.584" y="294.726" name="sensibilidad al kpi"/>
+				<aux x="1036.63" y="400.111" name="factor de acoplamiento"/>
+				<aux x="885.625" y="856.5" name="beta generacion entropia"/>
+				<aux x="1101.63" y="856.5" name="s2 eficiencia coordinacion"/>
+				<aux x="822.625" y="540.5" name="gamma coeficiente disipativo"/>
+				<aux x="147.008" y="596.324" name="s1 potencial creativo base"/>
+				<aux x="237.464" y="824" name="factor atenuacion creativa"/>
+				<aux x="1164.9" y="242.504" name="factor de desgaste cultural"/>
+				<aux x="797.688" y="314.5" name="firmeza coherencia por identidad"/>
+				<aux x="606.729" y="312.726" name="brecha de coherencia"/>
+				<aux x="374.048" y="382.111" name="s3 intrusividad medicion"/>
+				<aux x="920.271" y="457.326" name="s2 burocratizacion coordinacion"/>
+				<aux x="405.231" y="514.242" name="efecto goodhart simulacion kpis"/>
+				<aux x="306.662" y="633" name="s1 potencial creativo"/>
+				<flow label_side="bottom" x="568.625" y="606.5" name="tasa de sintonizacion">
+					<pts>
+						<pt x="506.125" y="606.5"/>
+						<pt x="631.125" y="606.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="914.625" y="797.5" name="generacion de ruido">
+					<pts>
+						<pt x="852.125" y="797.5"/>
+						<pt x="977.125" y="797.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="1072.63" y="797.5" name="disipacion de ruido">
+					<pts>
+						<pt x="1022.13" y="797.5"/>
+						<pt x="1147.13" y="797.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="726.625" y="606.5" name="tasa de decoherencia">
+					<pts>
+						<pt x="676.125" y="606.5"/>
+						<pt x="801.125" y="606.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="1036.63" y="296.5" name="erosion de la fortaleza">
+					<pts>
+						<pt x="986.125" y="296.5"/>
+						<pt x="1111.13" y="296.5"/>
+					</pts>
+				</flow>
+				<stock x="653.625" y="606.5" name="Coherencia Organizacional"/>
+				<stock x="999.625" y="797.5" name="Ruido Entropico"/>
+				<stock x="963.625" y="296.5" name="Fortaleza Cultura Identidad"/>
+				<connector uid="1" polarity="+" isee:polarity_placement="outside" angle="296.214">
+					<isee:documentation>Reasoning:
+S5 determina de manera directa el objetivo de firmeza del sistema.
+
+Polarity Reasoning: 
+Un incremento de S5 aumenta directamente la Firmeza de Coherencia de forma proporcional.</isee:documentation>
+					<isee:reasoning>S5 determina de manera directa el objetivo de firmeza del sistema.</isee:reasoning>
+					<isee:polarity_reasoning>Un incremento de S5 aumenta directamente la Firmeza de Coherencia de forma proporcional.</isee:polarity_reasoning>
+					<from>
+						<alias uid="2"/>
+					</from>
+					<to>firmeza_coherencia_por_identidad</to>
+				</connector>
+				<connector uid="3" polarity="+" isee:polarity_placement="outside" angle="195.992">
+					<isee:documentation>Reasoning:
+Una cultura fuerte apoya la firmeza de la identidad y metas.
+
+Polarity Reasoning: 
+Mayor fortaleza cultural incrementa la coherencia que la identidad proyecta.</isee:documentation>
+					<isee:reasoning>Una cultura fuerte apoya la firmeza de la identidad y metas.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor fortaleza cultural incrementa la coherencia que la identidad proyecta.</isee:polarity_reasoning>
+					<from>Fortaleza_Cultura_Identidad</from>
+					<to>firmeza_coherencia_por_identidad</to>
+				</connector>
+				<connector uid="4" polarity="+" isee:polarity_placement="outside" angle="65.6413">
+					<isee:documentation>Reasoning:
+La sintonizacion del sistema es un rol directo del S5.
+
+Polarity Reasoning: 
+Una mayor senal de S5 incrementa el ritmo de sintonizacion.</isee:documentation>
+					<isee:reasoning>La sintonizacion del sistema es un rol directo del S5.</isee:reasoning>
+					<isee:polarity_reasoning>Una mayor senal de S5 incrementa el ritmo de sintonizacion.</isee:polarity_reasoning>
+					<from>s5_laser_identidad</from>
+					<to>tasa_de_sintonizacion</to>
+				</connector>
+				<connector uid="5" polarity="-" isee:polarity_placement="outside" angle="118.096">
+					<isee:documentation>Reasoning:
+El ruido entropico dificulta y disminuye la tasa de sintonizacion.
+
+Polarity Reasoning: 
+Mas ruido disminuye de manera no lineal la capacidad de sintonizar el sistema.</isee:documentation>
+					<isee:reasoning>El ruido entropico dificulta y disminuye la tasa de sintonizacion.</isee:reasoning>
+					<isee:polarity_reasoning>Mas ruido disminuye de manera no lineal la capacidad de sintonizar el sistema.</isee:polarity_reasoning>
+					<from>
+						<alias uid="6"/>
+					</from>
+					<to>tasa_de_sintonizacion</to>
+				</connector>
+				<connector uid="7" polarity="+" isee:polarity_placement="outside" angle="93.3203">
+					<isee:documentation>Reasoning:
+Parametro base que impulsa positivamente el flujo.
+
+Polarity Reasoning: 
+Aumentar el alineamiento base acelera la sintonizacion.</isee:documentation>
+					<isee:reasoning>Parametro base que impulsa positivamente el flujo.</isee:reasoning>
+					<isee:polarity_reasoning>Aumentar el alineamiento base acelera la sintonizacion.</isee:polarity_reasoning>
+					<from>coherencia_base_alineamiento</from>
+					<to>tasa_de_sintonizacion</to>
+				</connector>
+				<connector uid="8" polarity="+" isee:polarity_placement="outside" angle="199.468">
+					<isee:documentation>Reasoning:
+Un objetivo de coherencia mas alto aumenta la brecha potencial.
+
+Polarity Reasoning: 
+A mayor exigencia de firmeza, mayor sera la brecha de coherencia detectada.</isee:documentation>
+					<isee:reasoning>Un objetivo de coherencia mas alto aumenta la brecha potencial.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor exigencia de firmeza, mayor sera la brecha de coherencia detectada.</isee:polarity_reasoning>
+					<from>firmeza_coherencia_por_identidad</from>
+					<to>brecha_de_coherencia</to>
+				</connector>
+				<connector uid="9" polarity="-" isee:polarity_placement="outside" angle="62.9765">
+					<isee:documentation>Reasoning:
+La coherencia real satisface el requerimiento del sistema.
+
+Polarity Reasoning: 
+A mayor coherencia organizativa, menor sera la brecha restante.</isee:documentation>
+					<isee:reasoning>La coherencia real satisface el requerimiento del sistema.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor coherencia organizativa, menor sera la brecha restante.</isee:polarity_reasoning>
+					<from>Coherencia_Organizacional</from>
+					<to>brecha_de_coherencia</to>
+				</connector>
+				<connector uid="10" polarity="+" isee:polarity_placement="outside" angle="158.661">
+					<isee:documentation>Reasoning:
+Una brecha alta genera presion en S3 para medir e intervenir.
+
+Polarity Reasoning: 
+Una mayor brecha dispara proporcionalmente un control de medicion mas intrusivo.</isee:documentation>
+					<isee:reasoning>Una brecha alta genera presion en S3 para medir e intervenir.</isee:reasoning>
+					<isee:polarity_reasoning>Una mayor brecha dispara proporcionalmente un control de medicion mas intrusivo.</isee:polarity_reasoning>
+					<from>brecha_de_coherencia</from>
+					<to>s3_intrusividad_medicion</to>
+				</connector>
+				<connector uid="11" polarity="+" isee:polarity_placement="outside" angle="285.03">
+					<isee:documentation>Reasoning:
+Sensibilidad que multiplica el impacto de la brecha.
+
+Polarity Reasoning: 
+Mayor sensibilidad genera una respuesta de medicion mas agresiva.</isee:documentation>
+					<isee:reasoning>Sensibilidad que multiplica el impacto de la brecha.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor sensibilidad genera una respuesta de medicion mas agresiva.</isee:polarity_reasoning>
+					<from>sensibilidad_al_kpi</from>
+					<to>s3_intrusividad_medicion</to>
+				</connector>
+				<connector uid="12" polarity="+" isee:polarity_placement="outside" angle="352.16">
+					<isee:documentation>Reasoning:
+La medicion exhaustiva fuerza una regulacion burocratica de S2.
+
+Polarity Reasoning: 
+La rigidez en el control S3 aumenta linealmente la burocracia en S2.</isee:documentation>
+					<isee:reasoning>La medicion exhaustiva fuerza una regulacion burocratica de S2.</isee:reasoning>
+					<isee:polarity_reasoning>La rigidez en el control S3 aumenta linealmente la burocracia en S2.</isee:polarity_reasoning>
+					<from>s3_intrusividad_medicion</from>
+					<to>s2_burocratizacion_coordinacion</to>
+				</connector>
+				<connector uid="13" polarity="+" isee:polarity_placement="outside" angle="206.185">
+					<isee:documentation>Reasoning:
+Factor multiplicativo de la burocratizacion.
+
+Polarity Reasoning: 
+Un factor mas alto vincula mas fuertemente la medicion con la rigidez burocratica.</isee:documentation>
+					<isee:reasoning>Factor multiplicativo de la burocratizacion.</isee:reasoning>
+					<isee:polarity_reasoning>Un factor mas alto vincula mas fuertemente la medicion con la rigidez burocratica.</isee:polarity_reasoning>
+					<from>factor_de_acoplamiento</from>
+					<to>s2_burocratizacion_coordinacion</to>
+				</connector>
+				<connector uid="14" polarity="+" isee:polarity_placement="outside" angle="269.049">
+					<isee:documentation>Reasoning:
+La burocratizacion entorpece la comunicacion y genera ruido.
+
+Polarity Reasoning: 
+Mas burocracia genera mas friccion y por ende incrementa la generacion de entropia.</isee:documentation>
+					<isee:reasoning>La burocratizacion entorpece la comunicacion y genera ruido.</isee:reasoning>
+					<isee:polarity_reasoning>Mas burocracia genera mas friccion y por ende incrementa la generacion de entropia.</isee:polarity_reasoning>
+					<from>s2_burocratizacion_coordinacion</from>
+					<to>generacion_de_ruido</to>
+				</connector>
+				<connector uid="15" polarity="+" isee:polarity_placement="outside" angle="63.8247">
+					<isee:documentation>Reasoning:
+Parametro de generacion de entropia.
+
+Polarity Reasoning: 
+Un beta mas alto aumenta directamente la velocidad de generacion de ruido.</isee:documentation>
+					<isee:reasoning>Parametro de generacion de entropia.</isee:reasoning>
+					<isee:polarity_reasoning>Un beta mas alto aumenta directamente la velocidad de generacion de ruido.</isee:polarity_reasoning>
+					<from>beta_generacion_entropia</from>
+					<to>generacion_de_ruido</to>
+				</connector>
+				<connector uid="16" polarity="-" isee:polarity_placement="outside" angle="219.371">
+					<isee:documentation>Reasoning:
+La coherencia amortigua o disminuye la generacion de friccion.
+
+Polarity Reasoning: 
+Una mayor coherencia reduce el factor (1 - Coherencia) disminuyendo el ruido.</isee:documentation>
+					<isee:reasoning>La coherencia amortigua o disminuye la generacion de friccion.</isee:reasoning>
+					<isee:polarity_reasoning>Una mayor coherencia reduce el factor (1 - Coherencia) disminuyendo el ruido.</isee:polarity_reasoning>
+					<from>
+						<alias uid="17"/>
+					</from>
+					<to>generacion_de_ruido</to>
+				</connector>
+				<connector uid="18" polarity="+" isee:polarity_placement="outside" angle="116.175">
+					<isee:documentation>Reasoning:
+La coordinacion de S2 ayuda a limpiar el ruido del sistema.
+
+Polarity Reasoning: 
+A mayor eficiencia, mas rapido se limpia la entropia acumulada.</isee:documentation>
+					<isee:reasoning>La coordinacion de S2 ayuda a limpiar el ruido del sistema.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor eficiencia, mas rapido se limpia la entropia acumulada.</isee:polarity_reasoning>
+					<from>s2_eficiencia_coordinacion</from>
+					<to>disipacion_de_ruido</to>
+				</connector>
+				<connector uid="19" polarity="+" isee:polarity_placement="outside" angle="226.375">
+					<isee:documentation>Reasoning:
+Un sistema coherente facilita la disipacion de entropia.
+
+Polarity Reasoning: 
+Mayor coherencia organizacional potencia la tasa de disipacion del ruido.</isee:documentation>
+					<isee:reasoning>Un sistema coherente facilita la disipacion de entropia.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor coherencia organizacional potencia la tasa de disipacion del ruido.</isee:polarity_reasoning>
+					<from>
+						<alias uid="20"/>
+					</from>
+					<to>disipacion_de_ruido</to>
+				</connector>
+				<connector uid="21" polarity="+" isee:polarity_placement="outside" angle="45.6864">
+					<isee:documentation>Reasoning:
+S5 da guia al esfuerzo de coordinacion para limpiar el ruido.
+
+Polarity Reasoning: 
+Mayor fuerza de S5 acelera proporcionalmente la disipacion.</isee:documentation>
+					<isee:reasoning>S5 da guia al esfuerzo de coordinacion para limpiar el ruido.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor fuerza de S5 acelera proporcionalmente la disipacion.</isee:polarity_reasoning>
+					<from>
+						<alias uid="22"/>
+					</from>
+					<to>disipacion_de_ruido</to>
+				</connector>
+				<connector uid="23" polarity="+" isee:polarity_placement="outside" angle="214.509">
+					<isee:documentation>Reasoning:
+Factor de degradacion natural.
+
+Polarity Reasoning: 
+Un coeficiente mas alto provoca que la decoherencia ocurra mas rapido.</isee:documentation>
+					<isee:reasoning>Factor de degradacion natural.</isee:reasoning>
+					<isee:polarity_reasoning>Un coeficiente mas alto provoca que la decoherencia ocurra mas rapido.</isee:polarity_reasoning>
+					<from>gamma_coeficiente_disipativo</from>
+					<to>tasa_de_decoherencia</to>
+				</connector>
+				<connector uid="24" polarity="+" isee:polarity_placement="outside" angle="96.5031">
+					<isee:documentation>Reasoning:
+El ruido ataca y deshace la coherencia estructurada.
+
+Polarity Reasoning: 
+A mas ruido entropico, mayor es el ritmo de perdida de coherencia.</isee:documentation>
+					<isee:reasoning>El ruido ataca y deshace la coherencia estructurada.</isee:reasoning>
+					<isee:polarity_reasoning>A mas ruido entropico, mayor es el ritmo de perdida de coherencia.</isee:polarity_reasoning>
+					<from>
+						<alias uid="25"/>
+					</from>
+					<to>tasa_de_decoherencia</to>
+				</connector>
+				<connector uid="26" polarity="+" isee:polarity_placement="outside" angle="40">
+					<isee:documentation>Reasoning:
+La decoherencia ocurre proporcionalmente a la coherencia que existe.
+
+Polarity Reasoning: 
+Mas coherencia expone mas estructura susceptible de ser degradada.</isee:documentation>
+					<isee:reasoning>La decoherencia ocurre proporcionalmente a la coherencia que existe.</isee:reasoning>
+					<isee:polarity_reasoning>Mas coherencia expone mas estructura susceptible de ser degradada.</isee:polarity_reasoning>
+					<from>Coherencia_Organizacional</from>
+					<to>tasa_de_decoherencia</to>
+				</connector>
+				<connector uid="27" polarity="+" isee:polarity_placement="outside" angle="263.279">
+					<isee:documentation>Reasoning:
+La presion de KPIs de S3 activa el comportamiento Goodhart.
+
+Polarity Reasoning: 
+Medir excesivamente causa que los agentes se enfoquen en la metrica y no en el valor.</isee:documentation>
+					<isee:reasoning>La presion de KPIs de S3 activa el comportamiento Goodhart.</isee:reasoning>
+					<isee:polarity_reasoning>Medir excesivamente causa que los agentes se enfoquen en la metrica y no en el valor.</isee:polarity_reasoning>
+					<from>s3_intrusividad_medicion</from>
+					<to>efecto_goodhart_simulacion_kpis</to>
+				</connector>
+				<connector uid="28" polarity="-" isee:polarity_placement="outside" angle="159.624">
+					<isee:documentation>Reasoning:
+La coherencia previene desviaciones y la distorsion de metas.
+
+Polarity Reasoning: 
+Una alta coherencia reduce la simulacion y el juego estrategico con las metricas.</isee:documentation>
+					<isee:reasoning>La coherencia previene desviaciones y la distorsion de metas.</isee:reasoning>
+					<isee:polarity_reasoning>Una alta coherencia reduce la simulacion y el juego estrategico con las metricas.</isee:polarity_reasoning>
+					<from>Coherencia_Organizacional</from>
+					<to>efecto_goodhart_simulacion_kpis</to>
+				</connector>
+				<connector uid="29" polarity="+" isee:polarity_placement="outside" angle="347.062">
+					<isee:documentation>Reasoning:
+El potencial de partida de S1.
+
+Polarity Reasoning: 
+Un mayor potencial base resulta en un mayor potencial creativo efectivo.</isee:documentation>
+					<isee:reasoning>El potencial de partida de S1.</isee:reasoning>
+					<isee:polarity_reasoning>Un mayor potencial base resulta en un mayor potencial creativo efectivo.</isee:polarity_reasoning>
+					<from>s1_potencial_creativo_base</from>
+					<to>s1_potencial_creativo</to>
+				</connector>
+				<connector uid="30" polarity="-" isee:polarity_placement="outside" angle="230.307">
+					<isee:documentation>Reasoning:
+La simulacion de KPIs drena la energia y restringe la autonomia creativa.
+
+Polarity Reasoning: 
+Mayor efecto Goodhart reduce de manera asintotica el potencial creativo de S1.</isee:documentation>
+					<isee:reasoning>La simulacion de KPIs drena la energia y restringe la autonomia creativa.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor efecto Goodhart reduce de manera asintotica el potencial creativo de S1.</isee:polarity_reasoning>
+					<from>efecto_goodhart_simulacion_kpis</from>
+					<to>s1_potencial_creativo</to>
+				</connector>
+				<connector uid="31" polarity="-" isee:polarity_placement="outside" angle="70.0849">
+					<isee:documentation>Reasoning:
+Determina el peso del castigo creativo por metricas.
+
+Polarity Reasoning: 
+Un factor mayor atenua el potencial creativo con mas fuerza.</isee:documentation>
+					<isee:reasoning>Determina el peso del castigo creativo por metricas.</isee:reasoning>
+					<isee:polarity_reasoning>Un factor mayor atenua el potencial creativo con mas fuerza.</isee:polarity_reasoning>
+					<from>factor_atenuacion_creativa</from>
+					<to>s1_potencial_creativo</to>
+				</connector>
+				<connector uid="32" polarity="+" isee:polarity_placement="outside" angle="257.32">
+					<isee:documentation>Reasoning:
+La simulacion y deshonestidad de metricas desgasta los valores culturales.
+
+Polarity Reasoning: 
+Mayor efecto Goodhart acelera proporcionalmente la erosion de la identidad.</isee:documentation>
+					<isee:reasoning>La simulacion y deshonestidad de metricas desgasta los valores culturales.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor efecto Goodhart acelera proporcionalmente la erosion de la identidad.</isee:polarity_reasoning>
+					<from>
+						<alias uid="33"/>
+					</from>
+					<to>erosion_de_la_fortaleza</to>
+				</connector>
+				<connector uid="34" polarity="+" isee:polarity_placement="outside" angle="202.829">
+					<isee:documentation>Reasoning:
+Tasa de desgaste por unidad de efecto Goodhart.
+
+Polarity Reasoning: 
+Un aumento en el factor de desgaste incrementa directamente la erosion cultural.</isee:documentation>
+					<isee:reasoning>Tasa de desgaste por unidad de efecto Goodhart.</isee:reasoning>
+					<isee:polarity_reasoning>Un aumento en el factor de desgaste incrementa directamente la erosion cultural.</isee:polarity_reasoning>
+					<from>factor_de_desgaste_cultural</from>
+					<to>erosion_de_la_fortaleza</to>
+				</connector>
+				<connector uid="35" polarity="+" isee:polarity_placement="outside" angle="40">
+					<isee:documentation>Reasoning:
+La erosion de la cultura es proporcional a la cantidad de cultura existente.
+
+Polarity Reasoning: 
+Mayor cultura existente representa una base mayor de donde erosionar.</isee:documentation>
+					<isee:reasoning>La erosion de la cultura es proporcional a la cantidad de cultura existente.</isee:reasoning>
+					<isee:polarity_reasoning>Mayor cultura existente representa una base mayor de donde erosionar.</isee:polarity_reasoning>
+					<from>Fortaleza_Cultura_Identidad</from>
+					<to>erosion_de_la_fortaleza</to>
+				</connector>
+				<connector uid="36" angle="25">
+					<from>Ruido_Entropico</from>
+					<to>disipacion_de_ruido</to>
+				</connector>
+				<connector uid="37" angle="205">
+					<from>Coherencia_Organizacional</from>
+					<to>tasa_de_sintonizacion</to>
+				</connector>
+				<connector uid="38" angle="205">
+					<from>Ruido_Entropico</from>
+					<to>generacion_de_ruido</to>
+				</connector>
+				<stacked_container uid="40" x="313.938" y="1232.56">
+					<table width="350" height="250">
+						<item type="time"/>
+						<item>
+							<entity name="Coherencia_Organizacional"/>
+						</item>
+						<item>
+							<entity name="Fortaleza_Cultura_Identidad"/>
+						</item>
+						<item>
+							<entity name="Ruido_Entropico"/>
+						</item>
+					</table>
+				</stacked_container>
+				<stacked_container uid="41" x="730.625" y="1232.56">
+					<table width="350" height="250">
+						<item type="time"/>
+						<item>
+							<entity name="Coherencia_Organizacional"/>
+							<isee:data name="Run 13"/>
+						</item>
+						<item>
+							<entity name="Fortaleza_Cultura_Identidad"/>
+						</item>
+						<item>
+							<entity name="Ruido_Entropico"/>
+						</item>
+					</table>
+				</stacked_container>
+				<stacked_container uid="42" x="1161.71" y="1245.97">
+					<table width="350" height="250">
+						<item type="time"/>
+						<item>
+							<entity name="Coherencia_Organizacional"/>
+							<isee:data name="Run 12"/>
+						</item>
+						<item>
+							<entity name="Fortaleza_Cultura_Identidad"/>
+						</item>
+						<item>
+							<entity name="Ruido_Entropico"/>
+						</item>
+					</table>
+				</stacked_container>
+				<alias font_style="italic" uid="2" x="744.377" y="215.504" width="18" height="18">
+					<of>s5_laser_identidad</of>
+				</alias>
+				<alias font_style="italic" uid="22" x="963.552" y="891" width="18" height="18">
+					<of>s5_laser_identidad</of>
+				</alias>
+				<alias font_style="italic" uid="33" x="1050.99" y="183.668" width="18" height="18">
+					<of>efecto_goodhart_simulacion_kpis</of>
+				</alias>
+				<alias font_style="italic" uid="17" x="1018.63" y="676.198" width="45" height="35">
+					<of>Coherencia_Organizacional</of>
+				</alias>
+				<alias font_style="italic" uid="20" x="1166.62" y="657.778" width="45" height="35">
+					<of>Coherencia_Organizacional</of>
+				</alias>
+				<alias font_style="italic" uid="6" x="636.375" y="758.049" width="45" height="35">
+					<of>Ruido_Entropico</of>
+				</alias>
+				<alias font_style="italic" uid="25" x="722.876" y="753.5" width="45" height="35">
+					<of>Ruido_Entropico</of>
+				</alias>
+			</view>
+		</views>
+	</model>
+</xmile>
+
