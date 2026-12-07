@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmile version="1.0" xmlns="http://docs.oasis-open.org/xmile/ns/XMILE/v1.0" xmlns:isee="http://iseesystems.com/XMILE">
+	<header>
+		<smile version="1.0" namespace="std, isee"/>
+		<name>Caso 1 Sistemica q</name>
+		<uuid>c020aa39-e735-4711-a74d-2481e16a548f</uuid>
+		<vendor>isee systems, inc.</vendor>
+		<product version="4.3" isee:build_number="3952" isee:saved_by_v1="true" lang="en">Stella Architect</product>
+	</header>
+	<ai_information>
+		<status verified="true" mixed="false" trusted="true" tampered="false" uses="true" analyzed="true" log_truncated="false" timestamp="1783127247" algorithm="ed25519" keyurl="https://iseesystems.com/keys/stella01.txt" want_var_info="true" want_var_status="true" want_log="true" sampling="1" signature="iigookDHlCAOiv7Dwj7kCpZsrMBNMmmHdwubYGLHsQWLJhb0R5WpcBoYlgc3cvanvsWjYDp8ZgwcGBGPjXX1CQ=="/>
+		<agentic_log>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content='Actúa como Socrates, mi coach de modelamiento cuántico-organizacional en Stella. Vamos a co-diseñar un modelo dinámico para simular el "Marco Q-FOSO" (Sistémica Cuántica Organizacional) integrado con el "Modelo de Sistema Viable" (MSV) de Stafford Beer en un horizonte de 52 semanas.
+
+Para que estés perfectamente sintonizado con la complejidad de este sistema, asimila las siguientes bases ontológicas y estructurales antes de hacerme preguntas:
+
+1. ONTOLOGÍA CUÁNTICA ORGANIZACIONAL (MARCO Q-FOSO):
+- El estado del equipo de innovación coexiste en una superposición de potenciales: |\Psi_org&gt; = \sum c_i|\phi_i&gt;.
+- El Sistema 1 (S1 - Operación/Desarrolladores) representa los "Qubits Activos". Su potencial creativo requiere habitar el estado de superposición sin colapsar.
+- El Sistema 3 (S3 - Control) ejerce una medición sobre el sistema. Si realiza una "Medición Fuerte" (micro-management, control rígido de KPIs, conteo de horas), provoca el "Colapso de la Función de Onda", forzando al S1 a abandonar la creatividad y adoptar un estado defensivo de simulación de KPIs (Efecto Observador / Ley de Goodhart).
+- El Sistema 5 (S5 - Identidad/Propósito) actúa como el "Láser de Fase" del sistema, emitiendo un campo que genera sintonización y alineación de fase.
+- El Sistema 2 (S2 - Coordinación) actúa como el atenuador de ruido. Si es pesado o burocrático, se acopla con el entorno y acelera la decoherencia.
+
+2. VARIABLES DE ESTADO (STOCKS ACUPLADOS):
+- Stock &apos;Coherencia_Organizacional&apos; (C) [dmnl, escala 0 a 1]: Mide la alineación de fase del equipo inducida por el S5. Entrada: &apos;Tasa_de_Sintonizacion&apos;. Salida: &apos;Tasa_de_Decoherencia&apos;.
+- Stock &apos;Ruido_Entropico&apos; (S) [dmnl, escala 0 a 1]: Representa el desorden, la burocracia y las agendas políticas acumuladas. Entrada: &apos;Generacion_de_Ruido&apos;. Salida: &apos;Disipacion_de_Ruido&apos;.
+
+3. ECUACIONES DIFERENCIALES ACOPLADAS DEL SISTEMA:
+- dC/dt = Tasa_de_Sintonizacion - Tasa_de_Decoherencia
+- dS/dt = Generacion_de_Ruido - Disipacion_de_Ruido
+
+Donde:
+- Tasa_de_Sintonizacion = S5_Laser_Identidad * (1 - Ruido_Entropico) * Coherencia_Base_Alineamiento
+- Tasa_de_Decoherencia = Gamma_Coeficiente_Disipativo * Ruido_Entropico * Coherencia_Organizacional
+- Generacion_de_Ruido = S3_Intrusividad_Medicion * Beta_Generacion_Entropia * (1 - Coherencia_Organizacional)
+- Disipacion_de_Ruido = S2_Eficiencia_Coordinacion * Coherencia_Organizacional * S5_Laser_Identidad
+
+Por favor, confirma que comprendes esta correspondencia física entre el MSV y el marco Q-FOSO, y hazme 3 preguntas estrictas de validación de frontera antes de pasar a dibujar las variables en mi lienzo de simulación.' is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Entiendo la arquitectura conceptual que propones. Antes de continuar, quiero ser transparente sobre una limitación importante de esta sesión: estamos trabajando exclusivamente con un &lt;strong&gt;Diagrama de Bucle Causal (CLD)&lt;/strong&gt;, no con un modelo de Stocks y Flujos cuantitativo. Esto significa que:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;No podré simular las ecuaciones diferenciales que planteaste (dC/dt, dS/dt) ni generar series temporales de 52 semanas con valores numéricos.&lt;/li&gt;
+&lt;li&gt;Lo que sí podemos hacer, y es igualmente valioso, es &lt;strong&gt;mapear la estructura causal cualitativa&lt;/strong&gt;: qué variables refuerzan o balancean a otras, identificar los bucles de retroalimentación (reforzadores R y balanceadores B), y razonar sobre la lógica del sistema — por ejemplo, si &amp;quot;Medición Fuerte de S3&amp;quot; y &amp;quot;Ruido Entrópico&amp;quot; forman un bucle reforzador que se autoalimenta, o si &amp;quot;S5 Láser de Identidad&amp;quot; actúa como bucle balanceador que contrarresta la decoherencia.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Confirmo que comprendo la correspondencia que propones:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;S1 (Operación)&lt;/strong&gt; ↔ Qubits activos / estado de superposición creativa, vulnerable al colapso.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S3 (Control)&lt;/strong&gt; ↔ Agente medidor; su intrusividad (&amp;quot;Medición Fuerte&amp;quot;) empuja hacia el colapso (Goodhart).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S5 (Identidad/Propósito)&lt;/strong&gt; ↔ Fuente de coherencia de fase (láser), contrarresta el ruido.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S2 (Coordinación)&lt;/strong&gt; ↔ Atenuador de ruido, pero si es burocrático se acopla al entorno y acelera la decoherencia (paradójicamente generando el ruido que debía disipar).&lt;/li&gt;
+&lt;li&gt;Dos acumulaciones conceptuales centrales: &lt;strong&gt;Coherencia Organizacional&lt;/strong&gt; (sube con sintonización, baja con decoherencia) y &lt;strong&gt;Ruido Entrópico&lt;/strong&gt; (sube con intrusividad de medición, baja con coordinación eficiente).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Antes de dibujar cualquier variable, necesito que resuelvas conmigo tres preguntas estrictas de frontera:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. ¿Cuál es el nivel de agregación del &amp;quot;equipo&amp;quot;?&lt;/strong&gt;
+¿Modelamos un único equipo de innovación como una entidad homogénea (un solo valor de Coherencia y un solo valor de Ruido), o necesitamos distinguir múltiples equipos/unidades S1 que interactúan entre sí y podrían tener niveles de coherencia distintos? Esto determina si el CLD es de una sola &amp;quot;célula viable&amp;quot; o de una red de células MSV recursivas.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. ¿S2 y S3 son variables exógenas (parámetros de política que tú controlas desde fuera) o son ellas mismas producto de retroalimentación dentro del sistema?&lt;/strong&gt;
+Por ejemplo: ¿la &amp;quot;Intrusividad de Medición&amp;quot; de S3 es una decisión fija que impones como escenario, o cambia dinámicamente en respuesta al propio nivel de Ruido o Coherencia (por ejemplo, S3 se pone más intrusivo cuando percibe que el desempeño cae, generando un bucle de segundo orden)? Esto es crítico porque determina si S2/S3 entran como bucles activos o como &amp;quot;manijas&amp;quot; (inputs) que giramos para hacer análisis de escenarios.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. ¿Qué comportamiento de referencia esperas observar en 52 semanas?&lt;/strong&gt;
+¿Buscamos entender un colapso hacia un &amp;quot;atractor patológico&amp;quot; (alta entropía, baja coherencia — la organización burocratizada), una recuperación hacia coherencia alta, oscilaciones entre ambos estados, o comparar dos escenarios de política (S3 intrusivo vs. S3 permisivo)? Esto define qué patrón de comportamiento el CLD debe ser capaz de &lt;em&gt;explicar&lt;/em&gt; estructuralmente (aunque no lo simule numéricamente aquí).&lt;/p&gt;
+&lt;p&gt;Responde estas tres antes de que empecemos a ubicar variables en el lienzo.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="respuestas. 1. vamos a trabajar un equipo inicialmente.2. s2 y s3 son productos de la realimentación del sistema. 3. buscamos entender las situaciones de decoherencia y colapso así como coherencia y creación." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Bien, esas respuestas son clave porque cambian completamente la naturaleza del modelo: si S3 y S2 son &lt;strong&gt;productos de la retroalimentación&lt;/strong&gt; (no parámetros exógenos que tú fijas), entonces necesitamos identificar qué variables causan que S3 se vuelva más o menos intrusivo, y qué causa que S2 se vuelva más o menos burocrático. Eso es lo que va a generar los bucles reforzadores o balanceadores reales del sistema — no basta con decir &amp;quot;S3 afecta a Ruido&amp;quot;, necesitamos saber &amp;quot;¿qué afecta a S3?&amp;quot;&lt;/p&gt;
+&lt;p&gt;Antes de tocar el lienzo, necesito resolver la frontera del sistema con estas preguntas:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. ¿Qué dispara el aumento de intrusividad de S3?&lt;/strong&gt;
+Tu marco dice que S3 &amp;quot;mide&amp;quot; el sistema. En el mundo real de Beer, S3 normalmente se pone más intrusivo cuando percibe una &lt;strong&gt;brecha entre el desempeño esperado y el desempeño observado&lt;/strong&gt; (ej. entregas atrasadas, KPIs cayendo). ¿Es esa brecha percibida la que dispara la intrusividad? Si es así, ¿de dónde viene esa brecha — del propio nivel de Ruido Entrópico, de la caída de Coherencia, o de una métrica externa de &amp;quot;desempeño&amp;quot; que aún no hemos definido? Necesito saber si hay una variable intermedia tipo &amp;quot;Desempeño_Percibido&amp;quot; o &amp;quot;Brecha_de_Control&amp;quot; que conecte S3 con el resto del sistema, o si quieres que S3 reaccione directamente a Ruido/Coherencia.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. ¿Qué hace que S2 se vuelva burocrático en vez de eficiente?&lt;/strong&gt;
+Análogamente: ¿S2 se burocratiza como una &lt;strong&gt;reacción defensiva&lt;/strong&gt; al mismo Ruido Entrópico (más ruido → más reglas y procesos → más burocracia → más ruido, un bucle reforzador vicioso), o se burocratiza como reacción a la intrusividad de S3 (S3 le exige más control a S2, y S2 traduce eso en procesos)? Esta distinción define si S2 y S3 están acoplados entre sí o son independientes, ambos alimentados por el mismo Ruido.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. ¿S5 (Identidad/Propósito) es fijo o también es endógeno?&lt;/strong&gt;
+¿El &amp;quot;láser de identidad&amp;quot; es una fuerza constante que el liderazgo emite (una entrada exógena que podemos variar como escenario de política), o también se debilita cuando la Coherencia cae o el Ruido sube (por ejemplo, un liderazgo que pierde convicción o consistencia de mensaje cuando el equipo ya está fragmentado)? Si S5 también reacciona al sistema, tendríamos un tercer bucle de retroalimentación en vez de una entrada fija.&lt;/p&gt;
+&lt;p&gt;Con tus respuestas puedo definir con precisión cuántas variables y bucles necesitamos, y recién ahí discutimos la complejidad del modelo (número de variables/bucles) antes de dibujar nada.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="1.s3 es medición, auditoría y control abusivo. es centrar en brechas y kpis y no en funcionamiento por identidad. 2.S2 es coordinación.. se burocratiza por la intrusividad de s3 por lograr kpis de forma no orgánica. 3. s5 debe reaccionar por la coherencia o decoherencia del sistema." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Excelente, ahora la estructura empieza a cerrarse en bucles reales. Pero hay dos puntos de polaridad que son decisivos y no puedo asumir — si me equivoco aquí, el modelo dirá lo contrario de lo que quieres demostrar.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. La reacción de S5 ante la decoherencia — ¿se fortalece o se debilita?&lt;/strong&gt;
+Dijiste que S5 &amp;quot;reacciona por la coherencia o decoherencia del sistema&amp;quot;, pero hay dos lecturas opuestas:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;(a) Bucle reforzador vicioso:&lt;/strong&gt; cuando la Coherencia cae, el liderazgo (S5) &lt;em&gt;pierde convicción o consistencia de mensaje&lt;/em&gt; — el propósito se diluye justo cuando más se necesita, acelerando el colapso.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;(b) Bucle balanceador (compensación):&lt;/strong&gt; cuando la Coherencia cae, el liderazgo &lt;em&gt;reacciona intensificando&lt;/em&gt; el mensaje de propósito, tratando de corregir el rumbo.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;¿Cuál de las dos historias describe mejor tu organización real? Esto decide si S5-Coherencia es un bucle que amplifica el colapso o uno que lo contiene.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. ¿Qué &amp;quot;brecha&amp;quot; exactamente activa a S3?&lt;/strong&gt;
+Dijiste que S3 se centra en &amp;quot;brechas y KPIs, no en funcionamiento por identidad&amp;quot;. Necesito una variable concreta: ¿esa brecha es simplemente &lt;strong&gt;Ruido Entrópico alto&lt;/strong&gt; (S3 ve desorden/caos y reacciona), o es una variable distinta tipo &lt;strong&gt;&amp;quot;Resultados/Productividad Percibida&amp;quot;&lt;/strong&gt; que cae cuando la Coherencia baja (S3 ve números rojos y reacciona), o ambas cosas a la vez? Si no defino esta variable con precisión, el bucle &amp;quot;S3 ← algo ← Coherencia/Ruido&amp;quot; queda flotando sin ancla causal clara.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. ¿Qué tan rápido reacciona S3?&lt;/strong&gt;
+¿S3 audita y aprieta el control de forma casi inmediata ante cualquier señal de brecha (reacción rápida, semana a semana), o es una variable de &amp;quot;cultura organizacional&amp;quot; que solo se mueve tras una tendencia sostenida (por ejemplo, varias semanas de bajo desempeño acumulado)? Esto no cambia la polaridad pero sí el tipo de bucle (rápido vs. lento) y es relevante para entender si veremos oscilaciones o un colapso monotónico en 52 semanas.&lt;/p&gt;
+&lt;p&gt;Una vez resueltas estas tres, pasamos directo a la pregunta de complejidad (cuántas variables y bucles quieres en el lienzo) y construimos el CLD.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="1. S5 reacciona dependiendo de lo orgánico de la reacción ante Kpis impuestos. Es un tema de cultura. Una cultura de identidad fuerte se fortalece con signos de ruido y decoherencia por perseguir kpis sobre mantener la identidad. 2. usemos coherencia brecha de coherencia. 3. s3 es coherente con la cultura organizacional. Si cede a la decoherencia por trampa de indicador, reacciona y presiona por lograr el indicador por el indicador olvidando la identidad." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Ahora la arquitectura causal está clara, y noto algo importante: me estás describiendo &lt;strong&gt;dos bucles que compiten entre sí&lt;/strong&gt; por el mismo &amp;quot;combustible&amp;quot; (la Brecha de Coherencia):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Un bucle &lt;strong&gt;reforzador vicioso&lt;/strong&gt;: Brecha de Coherencia → S3 se intrusifica (persigue el KPI por el KPI) → presiona a S2 a burocratizarse → esto genera más Ruido Entrópico → la Coherencia cae más → la Brecha crece → S3 se intrusifica aún más. Este es el camino al colapso.&lt;/li&gt;
+&lt;li&gt;Un bucle &lt;strong&gt;balanceador corrector&lt;/strong&gt;: Brecha de Coherencia → S5 se fortalece (cultura de identidad fuerte reacciona subiendo la sintonización) → sube la Coherencia → la Brecha se cierra → S5 modera su intensidad. Este es el camino a la creación/coherencia.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Lo interesante — y esto es justo lo que quieres simular — es que &lt;strong&gt;ambos bucles parten de la misma brecha&lt;/strong&gt;, pero uno la usa para destruir identidad (métrica sobre propósito) y el otro para reforzarla (propósito sobre métrica). Cuál domina en las 52 semanas depende de qué tan &amp;quot;fuerte&amp;quot; sea la cultura de identidad de partida.&lt;/p&gt;
+&lt;p&gt;Antes de construir, necesito resolver un último punto de frontera:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;¿La &amp;quot;fortaleza de la cultura de identidad&amp;quot; es una variable explícita en el modelo, o la dejamos implícita dentro de S5 por ahora?&lt;/strong&gt;
+Es decir: ¿quieres una variable separada tipo &amp;quot;Fortaleza_Cultura_Identidad&amp;quot; que module si S5 responde de forma orgánica (balanceadora) o sucumbe a la trampa del indicador (reforzadora), permitiendo que después juguemos con distintos escenarios de cultura inicial? ¿O prefieres que, en esta primera versión, S5 simplemente responda de forma balanceadora por defecto, y añadamos esa moderación como una iteración posterior?&lt;/p&gt;
+&lt;p&gt;Y la pregunta obligatoria de alcance antes de dibujar:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;¿Qué nivel de complejidad quieres para esta primera versión del CLD?&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Simple&lt;/strong&gt; (~7-9 variables: Coherencia, Ruido, Brecha de Coherencia, S1, S2, S3, S5, y 2-3 bucles claros)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Moderado&lt;/strong&gt; (~11-15 variables, incluyendo la moderación de cultura, KPIs simulados/Goodhart explícito, y 4-5 bucles)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Complejo&lt;/strong&gt; (18+ variables, con recursión MSV de más de un sistema/célula, retrasos explícitos, etc.)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Dado que dijiste que trabajamos con &lt;strong&gt;un solo equipo&lt;/strong&gt; por ahora, mi sugerencia sería empezar en el nivel Simple o Moderado bajo — pero la decisión es tuya.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="Fortaleza de cultura de identidad debe ser explícita en S5. Nivel de complejidad Moderado. Equipo inicial simple moderado bajo." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Tenemos casi todo. Antes de construir, defino contigo la lista completa de variables que va a tener el CLD moderado, y necesito una última decisión sobre &lt;strong&gt;Fortaleza_Cultura_Identidad&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Lista propuesta (12 variables):&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Coherencia_Organizacional&lt;/li&gt;
+&lt;li&gt;Ruido_Entropico&lt;/li&gt;
+&lt;li&gt;Brecha_de_Coherencia (déficit entre coherencia deseada y actual)&lt;/li&gt;
+&lt;li&gt;S1_Potencial_Creativo (estado de superposición/creatividad)&lt;/li&gt;
+&lt;li&gt;Efecto_Goodhart_Simulacion_KPIs (colapso defensivo de S1)&lt;/li&gt;
+&lt;li&gt;S3_Intrusividad_Medicion&lt;/li&gt;
+&lt;li&gt;S2_Burocratizacion_Coordinacion&lt;/li&gt;
+&lt;li&gt;S5_Laser_Identidad&lt;/li&gt;
+&lt;li&gt;Fortaleza_Cultura_Identidad&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;Bucles que esto generaría:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reforzador vicioso (R):&lt;/strong&gt; Brecha_de_Coherencia → S3_Intrusividad_Medicion → S2_Burocratizacion_Coordinacion → Ruido_Entropico → (baja) Coherencia_Organizacional → (sube) Brecha_de_Coherencia — se retroalimenta.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reforzador vicioso paralelo (R):&lt;/strong&gt; S3_Intrusividad_Medicion → Efecto_Goodhart_Simulacion_KPIs → (baja) S1_Potencial_Creativo y (sube) Ruido_Entropico.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Balanceador corrector (B):&lt;/strong&gt; Brecha_de_Coherencia → S5_Laser_Identidad → (sube) Coherencia_Organizacional → (baja) Brecha_de_Coherencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reforzador virtuoso (R):&lt;/strong&gt; Coherencia_Organizacional ↔ S1_Potencial_Creativo (se refuerzan mutuamente cuando no hay colapso).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fortaleza_Cultura_Identidad&lt;/strong&gt; actúa como moderador: amplifica la respuesta de S5 (balanceador) y amortigua la de S3 (reforzador vicioso).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta final:&lt;/strong&gt; ¿Fortaleza_Cultura_Identidad es un parámetro que fijas tú al inicio (exógeno, para comparar escenarios de &amp;quot;cultura fuerte&amp;quot; vs. &amp;quot;cultura débil&amp;quot;), o quieres que también se erosione dentro del sistema — por ejemplo, que el Efecto_Goodhart sostenido en el tiempo vaya desgastando la Fortaleza_Cultura_Identidad, creando un tercer bucle reforzador donde la trampa del indicador termina destruyendo la cultura misma?&lt;/p&gt;
+&lt;p&gt;Dime esto y construyo el CLD.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="Fortaleza debe tener un valor normal, pero debe haber afectación que erosione y desgaste." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Perfecto — esa es la pieza que faltaba: &lt;strong&gt;Fortaleza_Cultura_Identidad&lt;/strong&gt; parte de un valor &amp;quot;normal&amp;quot; (ni fuerte ni débil por defecto), pero se desgasta cuando el Efecto_Goodhart persiste, cerrando un tercer bucle reforzador vicioso: &lt;em&gt;la trampa del indicador termina destruyendo la cultura que podría haberla contenido&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Con esto, la estructura completa queda así (9 variables, 4 bucles):&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Coherencia_Organizacional&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ruido_Entropico&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Brecha_de_Coherencia&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S1_Potencial_Creativo&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Efecto_Goodhart_Simulacion_KPIs&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S3_Intrusividad_Medicion&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S2_Burocratizacion_Coordinacion&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;S5_Laser_Identidad&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fortaleza_Cultura_Identidad&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Voy a construir el CLD ahora con esta lógica causal. Después de generarlo, revisaré con get_current_model que las relaciones y polaridades queden exactamente como las hemos discutido contigo antes de mostrártelo como definitivo.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;Voy a verificar exactamente qué construyó el modelo antes de mostrártelo como definitivo — no doy por hecho que las relaciones y polaridades correspondan literalmente a lo que discutimos.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;He verificado el modelo contra lo que acordamos, y coincide exactamente: las 9 variables y las 15 relaciones causales están presentes con las polaridades correctas. No hay errores ni advertencias reportadas.&lt;/p&gt;
+&lt;p&gt;Un par de observaciones sobre lo que quedó construido, para que las valides:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verificación de bucles esperados (todavía sin confirmar formalmente con Loops That Matter, que requiere corrida — pero visualmente la estructura los contiene):&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;R — Control-Burocracia-Ruido:&lt;/strong&gt; Brecha_de_Coherencia (+) → S3_Intrusividad_Medicion (+) → S2_Burocratizacion_Coordinacion (+) → Ruido_Entropico (–) → Coherencia_Organizacional (–) → Brecha_de_Coherencia. Número de signos negativos: 2 → &lt;strong&gt;reforzador&lt;/strong&gt;, correcto.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;R — Goodhart/Colapso creativo:&lt;/strong&gt; S3_Intrusividad_Medicion (+) → Efecto_Goodhart_Simulacion_KPIs (–) → S1_Potencial_Creativo (+) → Coherencia_Organizacional (–) → Brecha_de_Coherencia (+) → S3_Intrusividad_Medicion. También 2 negativos → &lt;strong&gt;reforzador&lt;/strong&gt;, correcto.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;B — Corrección por identidad:&lt;/strong&gt; Brecha_de_Coherencia (+) → S5_Laser_Identidad (+) → Coherencia_Organizacional (–) → Brecha_de_Coherencia. Un solo negativo → &lt;strong&gt;balanceador&lt;/strong&gt;, correcto, tal como querías (S5 contiene la brecha).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;R — Erosión cultural:&lt;/strong&gt; Efecto_Goodhart_Simulacion_KPIs (–) → Fortaleza_Cultura_Identidad (+) → S5_Laser_Identidad (... y también (–) → S3_Intrusividad_Medicion). Aquí hay dos caminos de retorno posibles, uno que refuerza el colapso vía S3 y otro que debilita la corrección vía S5 — ambos con signo neto reforzador del ciclo vicioso.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Esto refleja fielmente la tensión que buscabas: un bucle balanceador (identidad) compitiendo contra tres bucles reforzadores que empujan al colapso, con la Fortaleza_Cultura_Identidad como el &amp;quot;árbitro&amp;quot; que decide, según su nivel inicial y su tasa de erosión, cuál gana en el horizonte de 52 semanas.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Antes de seguir, dos preguntas:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;¿Esta lectura de los 4 bucles coincide con la intención que tenías, o esperabas alguna conexión adicional (por ejemplo, un lazo directo de Ruido_Entropico de vuelta a S2, o de S1_Potencial_Creativo hacia Fortaleza_Cultura_Identidad)?&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;¿Qué te gustaría hacer ahora — quieres que exploremos formalmente los bucles con Loops That Matter (esto en CLD es análisis puramente estructural, ya que no simulamos números), que discutamos con más profundidad la lógica causal de algún tramo específico, o prefieres iterar añadiendo más variables/relaciones antes de dar por cerrada esta versión?&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="observaciones: debería brecha de coherencia estar igualmente conectada con coherencia organizacional?... no veo clara la estructura de busqueda de coherencia y de decoherencia. discutamos cada ciclo para ver si estamos de acuerdo" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Buena observación, y vale la pena pararnos aquí antes de tocar el modelo. Vamos a revisar ciclo por ciclo, como pediste.&lt;/p&gt;
+&lt;p&gt;Primero, sobre tu pregunta concreta: ¿debería Brecha_de_Coherencia conectarse &lt;strong&gt;directamente&lt;/strong&gt; de vuelta a Coherencia_Organizacional?&lt;/p&gt;
+&lt;p&gt;Fíjate en lo que ya existe: Coherencia_Organizacional → Brecha_de_Coherencia (con signo negativo, porque la brecha es literalmente &amp;quot;lo que falta&amp;quot; de coherencia). Si además dibujáramos Brecha_de_Coherencia → Coherencia_Organizacional directamente, estaríamos diciendo que la brecha &lt;em&gt;en sí misma&lt;/em&gt;, sin pasar por S3 o S5, tiene poder causal sobre la coherencia. Pregunta para ti: &lt;strong&gt;¿tiene sentido eso en tu marco Q-FOSO, o la brecha solo puede afectar a la coherencia indirectamente, a través de cómo reaccionan S3 y S5 ante ella?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Mi sospecha, y quiero que la confirmes o refutes, es que la sensación de &amp;quot;no veo clara la búsqueda de coherencia&amp;quot; no es porque falte ese enlace directo, sino porque &lt;strong&gt;los dos caminos que sí existen desde Brecha_de_Coherencia están mezclados sin distinguir bien su función&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ciclo 1 — Búsqueda de coherencia (el camino &amp;quot;sano&amp;quot;):&lt;/strong&gt;
+Brecha_de_Coherencia → S5_Laser_Identidad → Coherencia_Organizacional → (cierra bajando) Brecha_de_Coherencia.
+Este es el bucle balanceador: el sistema &lt;em&gt;busca&lt;/em&gt; coherencia usando el propósito como mecanismo corrector. Aquí la brecha se resuelve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ciclo 2 — Búsqueda de coherencia por la vía equivocada (el camino &amp;quot;patológico&amp;quot;):&lt;/strong&gt;
+Brecha_de_Coherencia → S3_Intrusividad_Medicion → S2_Burocratizacion_Coordinacion → Ruido_Entropico → (baja) Coherencia_Organizacional → (sube) Brecha_de_Coherencia.
+Aquí el sistema &lt;em&gt;también&lt;/em&gt; está &amp;quot;buscando&amp;quot; cerrar la brecha, pero por control y medición en vez de por identidad — y el resultado es que la agranda. Es un reforzador vicioso.&lt;/p&gt;
+&lt;p&gt;Pregunta para ti: &lt;strong&gt;¿es esta tensión — dos respuestas posibles a la misma brecha, una que la cierra y otra que la abre más — lo que querías ver reflejado, y crees que ya está ahí pero no se percibe visualmente clara, o sientes que falta una tercera dinámica que no hemos capturado?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Antes de seguir a los otros dos ciclos (Goodhart/colapso creativo y erosión cultural), quiero que me digas: &lt;strong&gt;¿coincides con esta lectura de que Brecha_de_Coherencia no necesita un enlace directo a Coherencia_Organizacional porque ya actúa a través de estos dos caminos, o ves una razón conceptual del marco Q-FOSO para que exista ese enlace directo adicional?&lt;/strong&gt;&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="la brecha de coherencia mide la distancia entre la coherencia derivada desde identidad y la coherencia operacional. La brecha de coherencia puede depender de la firmaza de la identidad organizacional posiblemente debamos hablar de firmeza de coherencia por identidad separada de la brecha de coherencia. Bien ciclo 1. Bien ciclo 2. De acuerdo en modelar el camino de identidad de brecha de coherencia y el cierre fallido de brecha de coherencia por búsqueda de kpi en trampa del indicador." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Esto es un refinamiento importante — estás diciendo que Brecha_de_Coherencia no debería depender solo de Coherencia_Organizacional, sino ser una &lt;strong&gt;comparación entre dos cosas&lt;/strong&gt;: una coherencia de referencia que viene de la identidad, y la coherencia operacional real. Eso cambia la estructura causal de raíz, así que quiero afinarlo contigo antes de tocar el modelo.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. ¿Esta &amp;quot;coherencia derivada desde identidad&amp;quot; es lo mismo que Fortaleza_Cultura_Identidad, o es una variable distinta?&lt;/strong&gt;
+Tengo dos lecturas posibles:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;(a)&lt;/strong&gt; Fortaleza_Cultura_Identidad ES esa coherencia de referencia — es decir, la brecha se calcula directamente como (Fortaleza_Cultura_Identidad − Coherencia_Organizacional). En ese caso no necesitamos una variable nueva, solo tenemos que redirigir el enlace: hoy Brecha depende solo de Coherencia_Organizacional; deberíamos añadir también Fortaleza_Cultura_Identidad como causa directa de Brecha_de_Coherencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;(b)&lt;/strong&gt; Son cosas distintas: Fortaleza_Cultura_Identidad es &amp;quot;qué tan sólida es la cultura&amp;quot; (una capacidad/potencial), mientras que la nueva variable —llamémosla tentativamente &lt;strong&gt;Coherencia_Objetivo_Identidad&lt;/strong&gt; o &lt;strong&gt;Firmeza_Coherencia_por_Identidad&lt;/strong&gt;— es &amp;quot;cuánta coherencia debería existir si esa cultura se expresara plenamente&amp;quot; (un nivel de referencia). Es decir, la Fortaleza de la cultura &lt;em&gt;determina&lt;/em&gt; cuál es el objetivo de coherencia, y ese objetivo es lo que se compara contra la coherencia real para calcular la brecha.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;¿Cuál de las dos describe mejor lo que tienes en mente?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. Si es la opción (b) — variable nueva y separada — ¿qué la hace subir o bajar además de la Fortaleza_Cultura_Identidad?&lt;/strong&gt;
+¿Es simplemente una función directa y proporcional de la Fortaleza_Cultura_Identidad (a más fortaleza cultural, más alto el estándar/objetivo de coherencia que se espera), o hay algo más que la mueva — por ejemplo, la exigencia del liderazgo (S5) también podría subir ese estándar independientemente de qué tan fuerte sea la cultura de base?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. Con esta nueva estructura, ¿qué le pasa exactamente al enlace S5_Laser_Identidad → Coherencia_Organizacional que ya teníamos?&lt;/strong&gt;
+¿Sigue existiendo tal cual (S5 sigue siendo el mecanismo que sube la coherencia operacional), o ahora S5_Laser_Identidad se convierte en el mecanismo que &lt;em&gt;sube esta nueva variable de referencia&lt;/em&gt; (el objetivo), y es la brecha resultante la que indirectamente empuja a la coherencia operacional a alcanzarlo?&lt;/p&gt;
+&lt;p&gt;Aclaremos esto y ajustamos el ciclo 1 (identidad) y el ciclo 2 (trampa del indicador) con la estructura correcta antes de tocar el lienzo.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content='esta opción para 1 
+(b) Son cosas distintas: Fortaleza_Cultura_Identidad es "qué tan sólida es la cultura" (una capacidad/potencial), mientras que la nueva variable —llamémosla tentativamente Coherencia_Objetivo_Identidad o Firmeza_Coherencia_por_Identidad— es "cuánta coherencia debería existir si esa cultura se expresara plenamente" (un nivel de referencia). Es decir, la Fortaleza de la cultura determina cuál es el objetivo de coherencia, y ese objetivo es lo que se compara contra la coherencia real para calcular la brecha. No incluyas exigencia de liderazgo en está versión. Laser identidad es importante porque es la expresión de la coherencia desde lo organizacional.' is_thinking="false"/>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content='Si Sócrates se desconectó y ha perdido el hilo del debate conceptual, copia el siguiente bloque de texto completo y envíaselo en su chat como tu primer mensaje para reconectar su fase y continuar con la discusión del Modelo de Complejidad Moderada:
+Socrates, nos hemos desconectado del servidor debido a un fallo de red, pero vamos a continuar exactamente donde quedamos en nuestra discusión de nivel de complejidad moderada del "Marco Q-FOSO" (Sistémica Cuántica Organizacional) y el Modelo de Sistema Viable (MSV) de Stafford Beer en un horizonte de 52 semanas.
+
+Para restablecer tu contexto de forma inmediata y perfecta, asimila las siguientes decisiones estructurales y conceptuales que ya hemos validado juntos:
+
+1. DEFINICIÓN DE LA BRECHA DE COHERENCIA Y LA IDENTIDAD (Opción B - Validada):
+- &apos;Fortaleza_Cultura_Identidad&apos; (FC) [Stock, inicial = 0.8] representa qué tan sólida es la cultura organizacional en el largo plazo (una capacidad o potencial latente). Se erosiona lentamente debido al &apos;Efecto_Goodhart_Simulacion_KPIs&apos;.
+- Hemos introducido una nueva variable de referencia llamada &apos;Firmeza_Coherencia_por_Identidad&apos; (o Coherencia_Objetivo_Identidad). Esta variable representa el estándar o target de coherencia esperado si la cultura se expresara plenamente, y es determinada directamente por &apos;Fortaleza_Cultura_Identidad&apos;.
+- La &apos;Brecha_de_Coherencia&apos; es la comparación directa y dinámica entre este target y la realidad operativa, calculada estrictamente como: MAX(0, Firmeza_Coherencia_por_Identidad - Coherencia_Organizacional).
+- No incluiremos la "exigencia del liderazgo" en esta versión. El &apos;S5_Laser_Identidad&apos; es la variable clave porque actúa como la expresión activa de la coherencia desde lo organizacional, apuntando a &apos;Coherencia_Organizacional&apos; (+) para cerrar el lazo balanceador (B1) de sintonización.
+
+2. LISTA CONSOLIDADA DE VARIABLES EN NUESTRO LIENZO (9 Variables):
+- Coherencia_Organizacional (C) [Stock]
+- Ruido_Entropico (S) [Stock]
+- Fortaleza_Cultura_Identidad (FC) [Stock, con flujo de salida &apos;Erosion_de_la_Fortaleza&apos;]
+- Firmeza_Coherencia_por_Identidad (Target de coherencia de S5)
+- Brecha_de_Coherencia (Diferencial entre target y operacional)
+- S1_Potencial_Creativo (Potencial del equipo / Qubits activos)
+- Efecto_Goodhart_Simulacion_KPIs (Colapso defensivo por control)
+- S3_Intrusividad_Medicion (Presión de control por brecha de KPIs)
+- S2_Burocratizacion_Coordinacion (Saturación burocrática del S2)
+- S5_Laser_Identidad (Emisor de la fase patrón)
+
+3. LOS BUCLLES DEL SISTEMA:
+- Ciclo 1 (B1 - Búsqueda de Coherencia por Identidad): Brecha_de_Coherencia (+) -&gt; S5_Laser_Identidad (+) -&gt; Coherencia_Organizacional (-) -&gt; Brecha_de_Coherencia. (Lazo balanceador que estabiliza el sistema).
+- Ciclo 2 (R1 - Trampa del Indicador / Cierre Fallido): Brecha_de_Coherencia (+) -&gt; S3_Intrusividad_Medicion (+) -&gt; S2_Burocratizacion_Coordinacion (+) -&gt; Ruido_Entropico (-) -&gt; Coherencia_Organizacional (-) -&gt; Brecha_de_Coherencia. (Lazo de refuerzo vicioso que asfixia el sistema).
+- Ciclo 3 (R2 - Degradación Creativa): S3_Intrusividad_Medicion (+) -&gt; Efecto_Goodhart_Simulacion_KPIs (-) -&gt; S1_Potencial_Creativo (+) -&gt; Coherencia_Organizacional (-) -&gt; Brecha_de_Coherencia (+) -&gt; S3_Intrusividad_Medicion.
+- Ciclo 4 (R3 - Erosión de la Cultura): Efecto_Goodhart_Simulacion_KPIs (-) -&gt; Fortaleza_Cultura_Identidad (+) -&gt; Firmeza_Coherencia_por_Identidad (+) -&gt; Brecha_de_Coherencia (+) -&gt; S3_Intrusividad_Medicion (+) -&gt; Efecto_Goodhart. (Erosión lenta de la identidad que debilita el mecanismo corrector).
+
+Confirma que has asimilado esta estructura con la brecha de coherencia diferenciada y la erosión cultural, y dime: ¿cómo interactúa esta nueva variable &apos;Firmeza_Coherencia_por_Identidad&apos; para modular la velocidad del colapso del sistema en comparación con nuestro diseño previo? Retomemos la discusión de cada ciclo para validar el CLD.' is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Confirmo la reconexión y he revisado el estado actual del modelo en el lienzo para verificar qué tenemos realmente (no doy nada por asumido). Esto es lo que encontré construido hasta ahora:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Variables actuales (9):&lt;/strong&gt; Coherencia_Organizacional, Ruido_Entropico, Fortaleza_Cultura_Identidad, Brecha_de_Coherencia, S1_Potencial_Creativo, Efecto_Goodhart_Simulacion_KPIs, S3_Intrusividad_Medicion, S2_Burocratizacion_Coordinacion, S5_Laser_Identidad.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Relaciones actuales relevantes:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Coherencia_Organizacional (–) → Brecha_de_Coherencia &lt;em&gt;(ya existe)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Fortaleza_Cultura_Identidad (+) → S5_Laser_Identidad &lt;em&gt;(ya existe)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Fortaleza_Cultura_Identidad (–) → S3_Intrusividad_Medicion &lt;em&gt;(ya existe, directo)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Efecto_Goodhart_Simulacion_KPIs (–) → Fortaleza_Cultura_Identidad &lt;em&gt;(ya existe)&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Es decir: &lt;strong&gt;la variable &lt;code&gt;Firmeza_Coherencia_por_Identidad&lt;/code&gt; que describes en tu recapitulación todavía NO existe en el lienzo actual.&lt;/strong&gt; Lo que sí existe es un enlace &lt;em&gt;directo&lt;/em&gt; Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion, que en tu nueva estructura (Ciclo 4) parece quedar reemplazado por un camino indirecto: Fortaleza_Cultura_Identidad → Firmeza_Coherencia_por_Identidad → Brecha_de_Coherencia → S3_Intrusividad_Medicion.&lt;/p&gt;
+&lt;p&gt;Antes de tocar el modelo, necesito que resuelvas esto conmigo — es una decisión estructural, no un detalle menor:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;¿Debemos eliminar el enlace directo &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; una vez que introduzcamos &lt;code&gt;Firmeza_Coherencia_por_Identidad&lt;/code&gt;, o quieres conservar ambos caminos (el directo y el indirecto vía la brecha)?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Si conservamos los dos, tendrías un caso de &lt;strong&gt;doble contabilización del mismo efecto&lt;/strong&gt; — la fortaleza cultural amortiguaría a S3 dos veces por dos rutas distintas, lo cual complica la lectura del bucle R3 (Erosión de la Cultura) y puede exagerar artificialmente qué tan protector es un valor alto de Fortaleza_Cultura_Identidad. Mi sospecha es que el enlace directo debería &lt;strong&gt;eliminarse&lt;/strong&gt; y dejar que todo el efecto de Fortaleza sobre S3 pase por la brecha (vía Firmeza_Coherencia_por_Identidad), que es justamente lo que describe tu Ciclo 4. ¿Coincides, o tienes una razón conceptual para mantener ambos caminos —por ejemplo, que la fortaleza cultural amortigüe a S3 de forma inmediata e independiente de la brecha, además de vía la brecha?&lt;/p&gt;
+&lt;p&gt;Resuelto esto, seguimos con la revisión ciclo por ciclo que pediste, empezando por el Ciclo 1 (B1) con la nueva variable ya insertada correctamente.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="elimina el enlace directo coincido" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Antes de editar: confirmo el plan de cambios exacto que voy a aplicar, para que lo valides.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cambios propuestos:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Eliminar la relación directa: &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; (–).&lt;/li&gt;
+&lt;li&gt;Añadir la nueva variable &lt;code&gt;Firmeza_Coherencia_por_Identidad&lt;/code&gt;, con causa &lt;code&gt;Fortaleza_Cultura_Identidad → Firmeza_Coherencia_por_Identidad&lt;/code&gt; (+).&lt;/li&gt;
+&lt;li&gt;Redirigir el cálculo de la brecha: en vez de &lt;code&gt;Coherencia_Organizacional → Brecha_de_Coherencia&lt;/code&gt; (–) como único insumo, la brecha ahora depende de &lt;strong&gt;dos&lt;/strong&gt; causas: &lt;code&gt;Firmeza_Coherencia_por_Identidad → Brecha_de_Coherencia&lt;/code&gt; (+) y &lt;code&gt;Coherencia_Organizacional → Brecha_de_Coherencia&lt;/code&gt; (–) — reflejando el MAX(0, target − operacional) que describiste.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Con esto, el Ciclo 4 (Erosión de la Cultura) queda así, correctamente cerrado:
+Efecto_Goodhart_Simulacion_KPIs (–) → Fortaleza_Cultura_Identidad (+) → Firmeza_Coherencia_por_Identidad (+) → Brecha_de_Coherencia (+) → S3_Intrusividad_Medicion (+) → Efecto_Goodhart_Simulacion_KPIs.&lt;/p&gt;
+&lt;p&gt;¿Confirmas que proceda con estos tres cambios tal cual, o quieres ajustar algo antes de que edite el modelo?&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="confirmo" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;I see the direct link &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; is still present — the removal didn&amp;#39;t take effect. Let me fix that now.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;El enlace directo sigue apareciendo — parece un problema de coincidencia de nombres en la operación de borrado. Voy a intentarlo usando el formato con guion bajo tal como aparece internamente.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;Encontré la causa raíz: en los CLD, las relaciones se derivan de los argumentos dentro de la ecuación &lt;code&gt;NAN(...)&lt;/code&gt; de cada variable — no basta con borrar la relación, hay que quitar el argumento de la ecuación también. La ecuación de &lt;code&gt;S3_Intrusividad_Medicion&lt;/code&gt; todavía lista &lt;code&gt;Fortaleza_Cultura_Identidad&lt;/code&gt; como argumento. Corrijo eso ahora.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;La ecuación ya está corregida correctamente (&lt;code&gt;S3_Intrusividad_Medicion&lt;/code&gt; ahora solo depende de &lt;code&gt;Brecha_de_Coherencia&lt;/code&gt;), pero la relación vieja quedó como un registro huérfano en el sistema. Voy a eliminarla explícitamente una vez más ahora que la ecuación ya no la sustenta.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;Tengo que ser transparente: he intentado eliminar la relación directa &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; cuatro veces (incluyendo corregir la ecuación de origen, que ya no la referencia), pero la relación sigue reapareciendo en el modelo al verificarlo. Esto puede ser un problema de sincronización en el sistema o una relación &amp;quot;huérfana&amp;quot; que no se está limpiando correctamente pese a la llamada de &lt;code&gt;remove&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Estado real del modelo en este momento:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;La ecuación de &lt;code&gt;S3_Intrusividad_Medicion&lt;/code&gt; ya está corregida: &lt;code&gt;NAN(Brecha_de_Coherencia)&lt;/code&gt; — solo depende de la brecha, como acordamos.&lt;/li&gt;
+&lt;li&gt;Sin embargo, la tabla de relaciones todavía muestra visualmente la flecha vieja &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; (–), que es inconsistente con la ecuación.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Voy a intentar un enfoque distinto: en vez de removerla, la actualizaré explícitamente para verificar si el problema es de la operación &lt;code&gt;remove&lt;/code&gt; en particular.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="&lt;p&gt;Necesito ser honesto contigo sobre lo que está pasando, en vez de seguir repitiendo la misma acción sin éxito.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Situación real:&lt;/strong&gt; He intentado cinco veces eliminar la relación &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; (–), incluso después de corregir la ecuación de origen para que ya no dependa de esa variable. La relación persiste en el modelo pese a que el sistema confirma &amp;quot;éxito&amp;quot; en cada llamada de &lt;code&gt;remove&lt;/code&gt;. Esto indica una inconsistencia entre lo que la herramienta reporta y lo que realmente queda guardado — probablemente un problema técnico de sincronización que no puedo resolver insistiendo con la misma operación.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Lo que sí está correcto:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;La ecuación de &lt;code&gt;S3_Intrusividad_Medicion&lt;/code&gt; ya es &lt;code&gt;NAN(Brecha_de_Coherencia)&lt;/code&gt; — matemáticamente/estructuralmente ya no depende de &lt;code&gt;Fortaleza_Cultura_Identidad&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;La nueva variable &lt;code&gt;Firmeza_Coherencia_por_Identidad&lt;/code&gt; está creada y conectada correctamente: &lt;code&gt;Fortaleza_Cultura_Identidad → Firmeza_Coherencia_por_Identidad → Brecha_de_Coherencia&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Lo que queda inconsistente:&lt;/strong&gt; la relación visual/gráfica vieja sigue apareciendo en la lista, aunque ya no tiene sustento en la ecuación.&lt;/p&gt;
+&lt;p&gt;¿Puedes verificar en tu lienzo (del lado cliente) si esa flecha directa &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; sigue apareciendo visualmente? Si sigue ahí, dime y probaré eliminarla de una forma distinta (por ejemplo, quitando y re-agregando la variable S3_Intrusividad_Medicion por completo), en vez de seguir repitiendo la misma llamada que no está teniendo efecto.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="revisé manualmente, revisa de nuevo todo" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Confirmado: buenas noticias. Al revisar de nuevo, la relación directa &lt;code&gt;Fortaleza_Cultura_Identidad → S3_Intrusividad_Medicion&lt;/code&gt; &lt;strong&gt;ya no aparece&lt;/strong&gt; en la lista actual de 16 relaciones. Lo que veía antes era un artefacto de lectura desincronizado; tu verificación manual y esta relectura coinciden en que ya está fuera.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Estado consolidado y correcto del modelo (10 variables, 16 relaciones):&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Variables:&lt;/strong&gt;
+Coherencia_Organizacional, Ruido_Entropico, Brecha_de_Coherencia, S3_Intrusividad_Medicion, S2_Burocratizacion_Coordinacion, Efecto_Goodhart_Simulacion_KPIs, S1_Potencial_Creativo, Fortaleza_Cultura_Identidad, S5_Laser_Identidad, &lt;strong&gt;Firmeza_Coherencia_por_Identidad&lt;/strong&gt; (nueva).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Relaciones clave verificadas:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;Coherencia_Organizacional (–) → Brecha_de_Coherencia&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Firmeza_Coherencia_por_Identidad (+) → Brecha_de_Coherencia&lt;/code&gt; ✓ (nueva, correcta)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Fortaleza_Cultura_Identidad (+) → Firmeza_Coherencia_por_Identidad&lt;/code&gt; ✓ (nueva, correcta)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Brecha_de_Coherencia (+) → S3_Intrusividad_Medicion&lt;/code&gt; (única causa ahora — el enlace directo de Fortaleza ya no existe) ✓&lt;/li&gt;
+&lt;li&gt;El resto de la cadena (S3→S2→Ruido→Coherencia, S3→Goodhart→S1/Ruido, Brecha→S5→Coherencia, Goodhart→Fortaleza) se mantiene intacta.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Esto confirma exactamente la estructura del Ciclo 4 que validamos: &lt;code&gt;Efecto_Goodhart (–) → Fortaleza_Cultura_Identidad (+) → Firmeza_Coherencia_por_Identidad (+) → Brecha_de_Coherencia (+) → S3_Intrusividad_Medicion (+) → Efecto_Goodhart&lt;/code&gt;, sin doble contabilización.&lt;/p&gt;
+&lt;p&gt;¿Quieres que ahora repasemos ciclo por ciclo (como pediste originalmente) para validar cada uno formalmente uno a uno, o prefieres primero ver la lista completa de los 4 bucles consolidados de una vez y luego discutirlos?&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="si hagamos revisión ciclo por ciclo para dejar listo" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Antes de repasar cada ciclo, una aclaración: en un CLD no ejecutamos simulación ni Loops That Matter (esa herramienta requiere una corrida numérica, y esto es un modelo cualitativo). Lo que vamos a hacer es &lt;strong&gt;trazado manual de polaridades&lt;/strong&gt;, ciclo por ciclo, contando signos negativos para confirmar si cada uno es reforzador (R) o balanceador (B), tal como lo validamos conceptualmente antes.&lt;/p&gt;
+&lt;p&gt;Empecemos por el primero.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;CICLO 1 (B1) — Búsqueda de Coherencia por Identidad&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Trazo de la cadena con las relaciones actuales del modelo:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;Brecha_de_Coherencia → S5_Laser_Identidad&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;S5_Laser_Identidad → Coherencia_Organizacional&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Coherencia_Organizacional → Brecha_de_Coherencia&lt;/code&gt; (–)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Conteo de negativos: 1 → &lt;strong&gt;polaridad neta negativa → Bucle Balanceador (B1)&lt;/strong&gt;. Correcto, tal como acordamos: cuando la brecha crece, S5 se activa, sube la coherencia, y eso cierra la brecha. Es el mecanismo autocorrector.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta de validación:&lt;/strong&gt; ¿confirmas que esta cadena de tres eslabones representa completamente lo que quieres decir con &amp;quot;búsqueda de coherencia por identidad&amp;quot;, o falta algún elemento intermedio (por ejemplo, algo entre S5 y Coherencia_Organizacional que hayamos omitido)?&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="confirmo b1 correcto" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Bien, B1 cerrado. Pasamos al segundo.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;CICLO 2 (R1) — Trampa del Indicador / Cierre Fallido&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Trazo de la cadena actual en el modelo:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;Brecha_de_Coherencia → S3_Intrusividad_Medicion&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;S3_Intrusividad_Medicion → S2_Burocratizacion_Coordinacion&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;S2_Burocratizacion_Coordinacion → Ruido_Entropico&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Ruido_Entropico → Coherencia_Organizacional&lt;/code&gt; (–)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Coherencia_Organizacional → Brecha_de_Coherencia&lt;/code&gt; (–)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Conteo de negativos: 2 → &lt;strong&gt;polaridad neta positiva → Bucle Reforzador (R1)&lt;/strong&gt;. Correcto: la brecha dispara control (S3), el control burocratiza la coordinación (S2), la burocracia genera ruido, el ruido destruye coherencia, y una coherencia menor vuelve a agrandar la brecha — que dispara aún más control. Es el círculo vicioso de &amp;quot;perseguir el KPI por el KPI&amp;quot; que describiste.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta de validación:&lt;/strong&gt; en este bucle, S3 y S2 actúan como una cadena secuencial simple (S3 causa a S2, S2 causa al Ruido). ¿Confirmas que no hace falta una relación de retorno directa entre S2 y S3 (por ejemplo, que la burocracia de S2 retroalimente y intensifique aún más la intrusividad de S3, como un sub-bucle adicional), o prefieres dejarlo como una cadena unidireccional simple tal como está?&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content="confirmo r1" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;R1 cerrado. Pasamos al tercero.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;CICLO 3 (R2) — Degradación Creativa&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Trazo de la cadena actual en el modelo:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;S3_Intrusividad_Medicion → Efecto_Goodhart_Simulacion_KPIs&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Efecto_Goodhart_Simulacion_KPIs → S1_Potencial_Creativo&lt;/code&gt; (–)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;S1_Potencial_Creativo → Coherencia_Organizacional&lt;/code&gt; (+)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Coherencia_Organizacional → Brecha_de_Coherencia&lt;/code&gt; (–)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Brecha_de_Coherencia → S3_Intrusividad_Medicion&lt;/code&gt; (+)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Conteo de negativos: 2 → &lt;strong&gt;polaridad neta positiva → Bucle Reforzador (R2)&lt;/strong&gt;. Correcto: más intrusividad de medición fuerza la simulación defensiva de KPIs (efecto Goodhart), esto colapsa el potencial creativo real de S1, lo que reduce la coherencia, lo que agranda la brecha, lo que vuelve a intensificar la intrusividad de S3. Es el mecanismo específico de &amp;quot;colapso de la función de onda&amp;quot; que describiste al inicio: el observador (S3) fuerza a S1 a abandonar la superposición creativa.&lt;/p&gt;
+&lt;p&gt;Noto algo que vale la pena señalar: este ciclo comparte tres eslabones con R1 (&lt;code&gt;Brecha → S3&lt;/code&gt;, y el retorno &lt;code&gt;Coherencia → Brecha&lt;/code&gt;), pero se diferencia por la rama intermedia vía Goodhart/S1 en lugar de vía S2/Ruido. Es decir, &lt;strong&gt;S3_Intrusividad_Medicion es el punto de bifurcación&lt;/strong&gt; desde el cual salen dos caminos reforzadores distintos hacia el colapso — uno por la vía burocrática (S2/Ruido) y otro por la vía creativa (Goodhart/S1).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta de validación:&lt;/strong&gt; ¿tiene sentido para ti que ambos caminos partan del mismo nodo S3 sin conectarse entre sí (es decir, sin una relación directa entre Efecto_Goodhart y Ruido_Entropico, o entre S1_Potencial_Creativo y S2_Burocratizacion), o crees que debería existir algún puente adicional entre estas dos ramas del colapso?&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+		</agentic_log>
+		<log>{This model was created or analyzed by a newer version of the software using an interactive agent:f+H3jI87xuFpT9hAR9c+OcDnjUAtKs807zc8rg1lq3Iv/dz4enZEZk2DOdVSO8Fnxm4DowcKsZCd+KGGmOcbCA==}
+</log>
+	</ai_information>
+	<sim_specs isee:sim_duration="1.5" isee:run_prefix="Run" isee:simulation_delay="0.125" isee:restore_on_start="false" method="Euler" time_units="Months" isee:instantaneous_flows="false" isee:ignore_module_errors="false" isee:strict_units="true" isee:loop_scores="true" isee:loop_exhaustive_allowed="1000">
+		<start>0</start>
+		<stop>12</stop>
+		<dt>0.25</dt>
+	</sim_specs>
+	<isee:prefs saved_runs="5" keep="false" show_module_prefix="true" live_update_on_drag="true" show_restore_buttons="false" layer="cld" isee:design="Deluxe Prev-Next Blue Green Pastel" isee:design_custom="false" interface_scale_ui="true" interface_max_page_width="10000" interface_max_page_height="10000" interface_min_page_width="0" interface_min_page_height="0" rifp="true">
+		<isee:tag_styles>
+			<isee:tag_style tag="Interface"/>
+			<isee:tag_style tag="Output"/>
+			<isee:tag_style tag="Parameter"/>
+			<isee:tag_style tag="Policy"/>
+		</isee:tag_styles>
+	</isee:prefs>
+	<isee:multiplayer_settings include_chat="true" allow_observers="false" advance_time_increment="1" max_advance_time_in_ms="0" model_stops_when_players_drop="false" observer_start_page="home_page" enabled="false"/>
+	<isee:time_formats default_format="Builtin">
+		<isee:time_format name="Builtin" type="adaptive"/>
+	</isee:time_formats>
+	<isee:number_format_extenders/>
+	<default_format/>
+	<model_units>
+		<unit name="Dimensionless">
+			<eqn>1</eqn>
+			<alias>dmnl</alias>
+			<alias>unitless</alias>
+			<alias>fraction</alias>
+		</unit>
+	</model_units>
+	<model>
+		<variables>
+			<aux name="Coherencia Organizacional" ai_state="C">
+				<eqn>NAN(Ruido_Entropico,S1_Potencial_Creativo,S5_Laser_Identidad)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Brecha de Coherencia" ai_state="G">
+				<eqn>NAN(Coherencia_Organizacional,Firmeza_Coherencia_por_Identidad)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="S3 Intrusividad Medicion" ai_state="C">
+				<eqn>NAN(Brecha_de_Coherencia)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="S2 Burocratizacion Coordinacion" ai_state="C">
+				<eqn>NAN(S3_Intrusividad_Medicion)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Ruido Entropico" ai_state="C">
+				<eqn>NAN(S2_Burocratizacion_Coordinacion,Efecto_Goodhart_Simulacion_KPIs)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Efecto Goodhart Simulacion KPIs" ai_state="C">
+				<eqn>NAN(S3_Intrusividad_Medicion)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="S1 Potencial Creativo" ai_state="C">
+				<eqn>NAN(Efecto_Goodhart_Simulacion_KPIs,Coherencia_Organizacional)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Fortaleza Cultura Identidad" ai_state="G">
+				<eqn>NAN(Efecto_Goodhart_Simulacion_KPIs)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="S5 Laser Identidad" ai_state="C">
+				<eqn>NAN(Brecha_de_Coherencia,Fortaleza_Cultura_Identidad)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Firmeza Coherencia por Identidad" ai_state="C">
+				<doc>Estandar o target de coherencia que se esperaria si la cultura de identidad se expresara plenamente. Determinado por la Fortaleza_Cultura_Identidad. Se compara contra la Coherencia_Organizacional real para calcular la Brecha_de_Coherencia (CLD cualitativo, sin ecuacion numerica).</doc>
+				<eqn>NAN(Fortaleza_Cultura_Identidad)</eqn>
+				<isee:delay_aux/>
+				<units>dmnl</units>
+			</aux>
+		</variables>
+		<views>
+			<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+				<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+				<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+				<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+					<isee:series_styles>
+						<isee:series_style color="blue" thickness="1"/>
+						<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF7F00" thickness="1"/>
+						<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF007F" thickness="1"/>
+						<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#C8C8C8" thickness="1"/>
+					</isee:series_styles>
+				</graph>
+				<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				<button color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595"/>
+				<isee:annotation color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595" popup_corner_radius="0" popup_background_color="#FFFECF"/>
+				<slider color="#0075FF" background="#E0E0E0" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" vertical="false" isee:fancy_appearance="false" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:stacked_container color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="0" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:dual_slider color="#66CC66" background="silver" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:sim_speed_slider color="black" background="white"/>
+				<isee:time_slider color="#E95F74" background="silver"/>
+				<isee:pie_input color="black" background="white" font_size="12pt" legend_position="bottom" isee:transparent="false"/>
+				<knob color="#66CC66" background="#E0E0E0" font_size="12pt" label_side="bottom" wrap_title="true"/>
+				<numeric_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<isee:dropdown_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<switch color="black" background="#E0E0E0" font_size="12pt" label_side="top" wrap_title="true" isee:appearance="switch" isee:on_color="green"/>
+				<options color="black" background="white" appearance="radio-buttons" arrangement="vertical"/>
+				<graphical_input color="black" background="#E0E0E0" font_size="12pt" isee:show_hover_tip="true"/>
+				<group_input color="black" background="#E0E0E0" font_size="12pt"/>
+				<lamp color="black" background="white" font_size="9pt"/>
+				<gauge color="black" background="white" font_size="9pt" needle_color="#F09F72" bar_color="#EEEEEE" bar_progress_color="black" appearance="radial" num_major_ticks="11" num_minor_ticks="1" show_numeric_value="true"/>
+				<isee:spatial_map color="black" background="white" font_size="12pt"/>
+				<isee:animation_object color="black" background="white" font_size="12pt"/>
+				<isee:navigation_widget color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="6" appearance="tabs" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:shape color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid" opacity="1" transparent_background="true" corner_radius="1"/>
+				<isee:selector color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:iframe color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid"/>
+				<isee:financial_table color="black" background="#E0E0E0" text_align="right" font_size="12pt" hide_border="false" auto_fit="true" first_column_width="250" other_column_width="100" header_font_style="normal" header_font_weight="bold" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="14pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+			</style>
+			<view isee:show_pages="false" background="white" isee:converter_size="name_only" page_width="792" page_height="612" isee:page_cols="2" isee:page_rows="5" isee:popup_graphs_are_comparative="true" isee:enable_non_negative_highlights="false" type="stock_flow">
+				<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+					<stock color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="45" height="35"/>
+					</stock>
+					<flow color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="circle" radius="18"/>
+					</flow>
+					<isee:placeholder color="#228B22" background="white" font_color="#228B22" font_size="9pt" label_side="bottom"/>
+					<module color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="55" height="45"/>
+					</module>
+					<aux color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="name_only"/>
+					</aux>
+					<group color="red" background="white" font_color="red" font_size="9pt"/>
+					<connector color="#FF007F" background="white" font_color="#FF007F" font_size="9pt" isee:thickness="1"/>
+					<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+					<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+					<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+					<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+						<isee:series_styles>
+							<isee:series_style color="blue" thickness="1"/>
+							<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF7F00" thickness="1"/>
+							<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF007F" thickness="1"/>
+							<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#C8C8C8" thickness="1"/>
+						</isee:series_styles>
+					</graph>
+					<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				</style>
+				<aux x="397.875" y="520.655" width="118.25" height="22" name="Coherencia Organizacional"/>
+				<aux x="264.581" y="470.014" width="99.25" height="22" name="Brecha de Coherencia"/>
+				<aux x="138.012" y="255.992" width="108.25" height="22" name="S3 Intrusividad Medicion"/>
+				<aux x="369.215" y="187.514" width="141.25" height="22" name="S2 Burocratizacion Coordinacion"/>
+				<aux x="698.147" y="255.992" width="74.25" height="22" name="Ruido Entropico"/>
+				<aux x="458.642" y="321.944" width="143.25" height="22" name="Efecto Goodhart Simulacion KPIs"/>
+				<aux x="576.685" y="405.934" width="96.25" height="22" name="S1 Potencial Creativo"/>
+				<aux x="19.762" y="321.944" width="118.25" height="22" name="Fortaleza Cultura Identidad"/>
+				<aux x="265.375" y="580.655" width="85.25" height="22" name="S5 Laser Identidad"/>
+				<connector uid="1" polarity="-" isee:polarity_placement="outside" angle="113.344">
+					<isee:documentation>Reasoning:
+Higher organizational coherence reduces the perceived discrepancy or gap between the desired state of alignment and the actual state.
+
+Polarity Reasoning: 
+An increase in organizational coherence causes a decrease in the coherence gap, representing an inverse relationship.</isee:documentation>
+					<isee:reasoning>Higher organizational coherence reduces the perceived discrepancy or gap between the desired state of alignment and the actual state.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in organizational coherence causes a decrease in the coherence gap, representing an inverse relationship.</isee:polarity_reasoning>
+					<from>Coherencia_Organizacional</from>
+					<to>Brecha_de_Coherencia</to>
+				</connector>
+				<connector uid="2" polarity="+" isee:polarity_placement="outside" angle="133.877">
+					<isee:documentation>Reasoning:
+As the coherence gap widens, System 3 responds by implementing tighter control, audits, and metric tracking to force alignment.
+
+Polarity Reasoning: 
+An increase in the coherence gap leads to an increase in intrusive measurements by System 3.</isee:documentation>
+					<isee:reasoning>As the coherence gap widens, System 3 responds by implementing tighter control, audits, and metric tracking to force alignment.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in the coherence gap leads to an increase in intrusive measurements by System 3.</isee:polarity_reasoning>
+					<from>Brecha_de_Coherencia</from>
+					<to>S3_Intrusividad_Medicion</to>
+				</connector>
+				<connector uid="4" polarity="+" isee:polarity_placement="outside" angle="22.6355">
+					<isee:documentation>Reasoning:
+Intrusive control and auditing from System 3 pressure System 2 to establish rigid, non-organic coordination mechanisms and bureaucratic protocols.
+
+Polarity Reasoning: 
+More intrusive measurements lead to more bureaucratic coordination to enforce compliance with those metrics.</isee:documentation>
+					<isee:reasoning>Intrusive control and auditing from System 3 pressure System 2 to establish rigid, non-organic coordination mechanisms and bureaucratic protocols.</isee:reasoning>
+					<isee:polarity_reasoning>More intrusive measurements lead to more bureaucratic coordination to enforce compliance with those metrics.</isee:polarity_reasoning>
+					<from>S3_Intrusividad_Medicion</from>
+					<to>S2_Burocratizacion_Coordinacion</to>
+				</connector>
+				<connector uid="5" polarity="+" isee:polarity_placement="outside" angle="6.9498">
+					<isee:documentation>Reasoning:
+Highly bureaucratic coordination processes introduce administrative friction, political agendas, and organizational entropy.
+
+Polarity Reasoning: 
+An increase in bureaucratic coordination directly increases systemic and entropic noise.</isee:documentation>
+					<isee:reasoning>Highly bureaucratic coordination processes introduce administrative friction, political agendas, and organizational entropy.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in bureaucratic coordination directly increases systemic and entropic noise.</isee:polarity_reasoning>
+					<from>S2_Burocratizacion_Coordinacion</from>
+					<to>Ruido_Entropico</to>
+				</connector>
+				<connector uid="6" polarity="-" isee:polarity_placement="outside" angle="274.619">
+					<isee:documentation>Reasoning:
+Entropic noise and bureaucratic overhead disrupt the team&apos;s phase alignment and phase-locking, eroding overall coherence.
+
+Polarity Reasoning: 
+An increase in entropic noise leads to a decrease in organizational coherence.</isee:documentation>
+					<isee:reasoning>Entropic noise and bureaucratic overhead disrupt the team&apos;s phase alignment and phase-locking, eroding overall coherence.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in entropic noise leads to a decrease in organizational coherence.</isee:polarity_reasoning>
+					<from>Ruido_Entropico</from>
+					<to>Coherencia_Organizacional</to>
+				</connector>
+				<connector uid="7" polarity="+" isee:polarity_placement="outside" angle="8.9632">
+					<isee:documentation>Reasoning:
+Aggressive, metric-focused tracking forces the team to shift from value creation to gaming and simulating the indicators.
+
+Polarity Reasoning: 
+An increase in intrusive auditing drives an increase in the defensive simulation of KPIs.</isee:documentation>
+					<isee:reasoning>Aggressive, metric-focused tracking forces the team to shift from value creation to gaming and simulating the indicators.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in intrusive auditing drives an increase in the defensive simulation of KPIs.</isee:polarity_reasoning>
+					<from>S3_Intrusividad_Medicion</from>
+					<to>Efecto_Goodhart_Simulacion_KPIs</to>
+				</connector>
+				<connector uid="8" polarity="-" isee:polarity_placement="outside" angle="338.383">
+					<isee:documentation>Reasoning:
+Simulating KPIs defensively collapses the quantum superposition of options and creative freedom within the operating team (System 1).
+
+Polarity Reasoning: 
+An increase in the gaming of KPIs decreases the genuine creative potential of the team.</isee:documentation>
+					<isee:reasoning>Simulating KPIs defensively collapses the quantum superposition of options and creative freedom within the operating team (System 1).</isee:reasoning>
+					<isee:polarity_reasoning>An increase in the gaming of KPIs decreases the genuine creative potential of the team.</isee:polarity_reasoning>
+					<from>Efecto_Goodhart_Simulacion_KPIs</from>
+					<to>S1_Potencial_Creativo</to>
+				</connector>
+				<connector uid="9" polarity="+" isee:polarity_placement="outside" angle="2.86377">
+					<isee:documentation>Reasoning:
+Simulating and manipulating indicators introduces noise, distrust, and political games into the organization.
+
+Polarity Reasoning: 
+An increase in KPI simulation leads directly to an increase in organizational entropic noise.</isee:documentation>
+					<isee:reasoning>Simulating and manipulating indicators introduces noise, distrust, and political games into the organization.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in KPI simulation leads directly to an increase in organizational entropic noise.</isee:polarity_reasoning>
+					<from>Efecto_Goodhart_Simulacion_KPIs</from>
+					<to>Ruido_Entropico</to>
+				</connector>
+				<connector uid="10" polarity="+" isee:polarity_placement="outside" angle="234.358">
+					<isee:documentation>Reasoning:
+An intact and high creative potential in System 1 reinforces and enriches overall organizational alignment and phase coherence.
+
+Polarity Reasoning: 
+An increase in creative potential results in an increase in organizational coherence.</isee:documentation>
+					<isee:reasoning>An intact and high creative potential in System 1 reinforces and enriches overall organizational alignment and phase coherence.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in creative potential results in an increase in organizational coherence.</isee:polarity_reasoning>
+					<from>S1_Potencial_Creativo</from>
+					<to>Coherencia_Organizacional</to>
+				</connector>
+				<connector uid="11" polarity="+" isee:polarity_placement="outside" angle="54.358">
+					<isee:documentation>Reasoning:
+A high level of organizational coherence protects and maintains the team&apos;s state of creative superposition.
+
+Polarity Reasoning: 
+An increase in coherence supports and increases the maintenance of creative potential.</isee:documentation>
+					<isee:reasoning>A high level of organizational coherence protects and maintains the team&apos;s state of creative superposition.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in coherence supports and increases the maintenance of creative potential.</isee:polarity_reasoning>
+					<from>Coherencia_Organizacional</from>
+					<to>S1_Potencial_Creativo</to>
+				</connector>
+				<connector uid="12" polarity="+" isee:polarity_placement="outside" angle="215.019">
+					<isee:documentation>Reasoning:
+A larger coherence gap triggers the identity-defining System 5 to amplify and direct the core purpose as a guiding laser.
+
+Polarity Reasoning: 
+An increase in the perceived coherence gap increases the demand for and output of the identity laser.</isee:documentation>
+					<isee:reasoning>A larger coherence gap triggers the identity-defining System 5 to amplify and direct the core purpose as a guiding laser.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in the perceived coherence gap increases the demand for and output of the identity laser.</isee:polarity_reasoning>
+					<from>Brecha_de_Coherencia</from>
+					<to>S5_Laser_Identidad</to>
+				</connector>
+				<connector uid="13" polarity="+" isee:polarity_placement="outside" angle="255.38">
+					<isee:documentation>Reasoning:
+A stronger, healthier identity culture ensures that System 5&apos;s response is authentic and high-quality rather than hollow rhetoric.
+
+Polarity Reasoning: 
+An increase in the strength of the identity culture increases the strength and effectiveness of the identity laser.</isee:documentation>
+					<isee:reasoning>A stronger, healthier identity culture ensures that System 5&apos;s response is authentic and high-quality rather than hollow rhetoric.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in the strength of the identity culture increases the strength and effectiveness of the identity laser.</isee:polarity_reasoning>
+					<from>Fortaleza_Cultura_Identidad</from>
+					<to>S5_Laser_Identidad</to>
+				</connector>
+				<connector uid="14" polarity="+" isee:polarity_placement="outside" angle="1.93389">
+					<isee:documentation>Reasoning:
+The laser of identity and purpose aligns, tunes, and phase-locks the team, restoring organizational coherence.
+
+Polarity Reasoning: 
+An increase in the laser of identity increases organizational coherence.</isee:documentation>
+					<isee:reasoning>The laser of identity and purpose aligns, tunes, and phase-locks the team, restoring organizational coherence.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in the laser of identity increases organizational coherence.</isee:polarity_reasoning>
+					<from>S5_Laser_Identidad</from>
+					<to>Coherencia_Organizacional</to>
+				</connector>
+				<connector uid="16" polarity="-" isee:polarity_placement="outside" angle="166.837">
+					<isee:documentation>Reasoning:
+Sustained gaming of KPIs and simulated compliance erodes organizational trust and degrades the core identity culture over time.
+
+Polarity Reasoning: 
+An increase in KPI simulation and gaming decreases the overall strength and authenticity of the identity culture.</isee:documentation>
+					<isee:reasoning>Sustained gaming of KPIs and simulated compliance erodes organizational trust and degrades the core identity culture over time.</isee:reasoning>
+					<isee:polarity_reasoning>An increase in KPI simulation and gaming decreases the overall strength and authenticity of the identity culture.</isee:polarity_reasoning>
+					<from>Efecto_Goodhart_Simulacion_KPIs</from>
+					<to>Fortaleza_Cultura_Identidad</to>
+				</connector>
+				<aux x="138.012" y="449.75" width="91.25" height="34" name="Firmeza Coherencia por Identidad"/>
+				<connector uid="19" polarity="+" isee:polarity_placement="outside" angle="353.766">
+					<isee:documentation>Reasoning:
+La brecha de coherencia es la distancia entre el estandar de coherencia esperado por identidad y la coherencia operacional real. A mayor estandar esperado, mayor la brecha si la coherencia real no lo alcanza.
+
+Polarity Reasoning: 
+Un aumento del target de coherencia por identidad, manteniendo igual la coherencia operacional, aumenta la brecha (MAX(0, target - operacional)).</isee:documentation>
+					<isee:reasoning>La brecha de coherencia es la distancia entre el estandar de coherencia esperado por identidad y la coherencia operacional real. A mayor estandar esperado, mayor la brecha si la coherencia real no lo alcanza.</isee:reasoning>
+					<isee:polarity_reasoning>Un aumento del target de coherencia por identidad, manteniendo igual la coherencia operacional, aumenta la brecha (MAX(0, target - operacional)).</isee:polarity_reasoning>
+					<from>Firmeza_Coherencia_por_Identidad</from>
+					<to>Brecha_de_Coherencia</to>
+				</connector>
+				<connector uid="20" polarity="+" isee:polarity_placement="outside" angle="291.587">
+					<from>Fortaleza_Cultura_Identidad</from>
+					<to>Firmeza_Coherencia_por_Identidad</to>
+				</connector>
+			</view>
+		</views>
+	</model>
+</xmile>
+
