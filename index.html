@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="metis-project-id" content="2026_sistemica_cuantica" />
+  <title>Observer-Induced Decoherence and Goodhart Traps in Viable Organizations: A Continuous-Time Cybernetic Model — Interactive RK4 Simulator</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 1.5rem auto; max-width: 1060px; padding: 0 1rem; color: #0f172a; background: #f8fafc; }
+    .card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 1.25rem; margin-bottom: 1rem; }
+    h1 { font-size: 1.22rem; margin: 0 0 0.35rem 0; color: #0c2340; }
+    .subtitle { font-size: 0.86rem; color: #475569; margin: 0 0 0.85rem 0; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.75rem 0; }
+    button { border: 1px solid #0f766e; background: #f0fdfa; color: #0f766e; padding: 0.4rem 0.75rem; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.82rem; }
+    button.active { background: #0f766e; color: #ffffff; }
+    .sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.8rem; margin: 0.9rem 0; background: #f8fafc; padding: 0.85rem; border-radius: 8px; border: 1px solid #e2e8f0; }
+    .slider-box label { display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #334155; margin-bottom: 0.25rem; }
+    .slider-box input { width: 100%; accent-color: #0f766e; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.7rem; margin-top: 0.75rem; }
+    .metric { background: #f1f5f9; padding: 0.7rem; border-radius: 8px; }
+    .metric span { display: block; font-size: 0.75rem; color: #475569; }
+    .metric strong { font-size: 1.15rem; color: #0c2340; }
+    svg { width: 100%; height: 300px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.8rem; color: #334155; margin-top: 0.55rem; }
+    .dot { display: inline-block; width: 11px; height: 3px; vertical-align: middle; margin-right: 4px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Observer-Induced Decoherence and Goodhart Traps in Viable Organizations: A Continuous-Time Cybernetic Model</h1>
+    <p class="subtitle">Interactive RK4 cybernetic simulator (&Delta;t = 0.25 weeks, 0–52 weeks) by Jorge Andrick Parra Valencia (UNAB).</p>
+    <div class="controls" id="btns"></div>
+    <div id="rc_banner" style="background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:0.65rem 0.9rem;font-size:0.82rem;color:#0f172a;margin:0.5rem 0;">
+      <strong>Empirical Reality Check (2019–2024):</strong>
+      NHS Staff Survey (MAPE = 2.14%, Theil U = 0.0150) &bull;
+      Gallup U.S. Engagement (MAPE = 4.02%, Theil U = 0.0268).
+      <label style="margin-left:0.8rem;font-weight:600;cursor:pointer;"><input type="checkbox" id="chk_rc" checked /> Overlay NHS &amp; Gallup observed points</label>
+    </div>
+    <div class="sliders">
+      <div class="slider-box"><label>S3 KPI Intrusiveness <span id="v_k">2.00</span></label><input id="s_k" type="range" min="0" max="10" step="0.2" value="2.0" /></div>
+      <div class="slider-box"><label>S5 Identity Strength <span id="v_s5">0.80</span></label><input id="s_s5" type="range" min="0.4" max="1" step="0.02" value="0.80" /></div>
+      <div class="slider-box"><label>S2 Coordination Eff. <span id="v_s2">0.10</span></label><input id="s_s2" type="range" min="0.02" max="0.5" step="0.02" value="0.10" /></div>
+      <div class="slider-box"><label>Dissipative Rate &gamma; <span id="v_g">0.25</span></label><input id="s_g" type="range" min="0" max="0.5" step="0.02" value="0.25" /></div>
+    </div>
+    <div class="metrics" id="kpis"></div>
+  </div>
+  <div class="card">
+    <svg id="chart" viewBox="0 0 860 300"></svg>
+    <div class="legend">
+      <span><i class="dot" style="background:#0f766e"></i>Coherence C(t)</span>
+      <span><i class="dot" style="background:#d97706"></i>Entropic Noise N(t)</span>
+      <span><i class="dot" style="background:#b91c1c"></i>Cultural Strength F(t)</span>
+      <span><i class="dot" style="background:#1e3a8a"></i>S1 Creative Potential</span>
+    </div>
+  </div>
+  <script>
+    const META = {"base": {"s5_laser_identidad": 0.8, "coherencia_base_alineamiento": 0.15, "sensibilidad_al_kpi": 2.0, "factor_de_acoplamiento": 1.0, "beta_generacion_entropia": 0.2, "s2_eficiencia_coordinacion": 0.1, "gamma_coeficiente_disipativo": 0.25, "s1_potencial_creativo_base": 1.0, "factor_atenuacion_creativa": 0.5, "factor_de_desgaste_cultural": 0.05}, "presets": {"S0_Baseline": {"nombre": "S0: Baseline (Calibrated)", "cambios": {}}, "S1_Intrusive_KPI_Trap": {"nombre": "S1: Intrusive KPI Surveillance", "cambios": {"s5_laser_identidad": 1.0, "sensibilidad_al_kpi": 4.5, "factor_de_acoplamiento": 1.5, "beta_generacion_entropia": 0.45, "gamma_coeficiente_disipativo": 0.35, "factor_de_desgaste_cultural": 0.12}}, "S2_Enabling_Coordination": {"nombre": "S2: Enabling Coordination (S2)", "cambios": {"s5_laser_identidad": 1.0, "sensibilidad_al_kpi": 1.2, "factor_de_acoplamiento": 0.5, "beta_generacion_entropia": 0.45, "s2_eficiencia_coordinacion": 0.35, "gamma_coeficiente_disipativo": 0.35}}, "S3_Identity_Reinforcement": {"nombre": "S3: Identity Reinforcement (S5)", "cambios": {"s5_laser_identidad": 0.95, "coherencia_base_alineamiento": 0.3, "sensibilidad_al_kpi": 2.0, "gamma_coeficiente_disipativo": 0.18}}, "S4_Coordinated_VSM_Governance": {"nombre": "S4: Coordinated VSM Governance", "cambios": {"sensibilidad_al_kpi": 0.5, "factor_de_acoplamiento": 0.4, "s2_eficiencia_coordinacion": 0.4, "s5_laser_identidad": 0.95, "coherencia_base_alineamiento": 0.3, "gamma_coeficiente_disipativo": 0.1}}, "E1_Zero_Control_Zero_Noise": {"nombre": "E1: Extreme Zero Intrusiveness", "cambios": {"sensibilidad_al_kpi": 0.0, "gamma_coeficiente_disipativo": 0.0, "s2_eficiencia_coordinacion": 0.5}}, "E2_Extreme_KPI_Surveillance": {"nombre": "E2: Extreme KPI Surveillance", "cambios": {"s5_laser_identidad": 1.0, "sensibilidad_al_kpi": 10.0, "factor_de_acoplamiento": 2.5, "beta_generacion_entropia": 0.8, "gamma_coeficiente_disipativo": 0.45, "factor_de_desgaste_cultural": 0.25}}}, "reality_check": {"rmse_coherencia_s4_vs_s0": 0.1344, "theil_u_coherencia_s4_vs_s0": 0.0727, "rmse_s1_s4_vs_s0": 0.0, "e1_c_52": 1.0, "e1_f_52": 0.8, "e2_c_52": 0.0, "e2_s1_52": 0.957, "e2_f_52": 0.009, "nhs": {"years": [2019, 2020, 2021, 2022, 2023, 2024], "obs": [0.704, 0.705, 0.678, 0.682, 0.683, 0.685], "pred": [0.704, 0.6763, 0.6726, 0.6823, 0.6991, 0.7233], "stress_obs": [0.403, 0.44, 0.471, 0.449, 0.418, 0.417], "rmse": 0.0207, "mape_pct": 2.14, "theil_u": 0.015}, "gallup": {"years": [2019, 2020, 2021, 2022, 2023, 2024], "obs": [0.35, 0.36, 0.34, 0.32, 0.33, 0.31], "pred": [0.35, 0.3284, 0.3197, 0.3187, 0.3226, 0.3308], "rmse": 0.0178, "mape_pct": 4.02, "theil_u": 0.0268}}, "invarianza": {"S4_gt_S0_pct": 100.0, "S4_gt_S2_pct": 31.2, "S0_gt_S1_pct": 100.0}};
+    const presets = META.presets;
+    let activePreset = "S4_Coordinated_VSM_Governance";
+    function deriv(c, n, f, p) {
+      const cc = Math.max(0, Math.min(1, c)), nn = Math.max(0, Math.min(1, n)), ff = Math.max(0, Math.min(1, f));
+      const firm = p.s5_laser_identidad * ff;
+      const gap = Math.max(0, firm - cc);
+      const s3 = gap * p.sensibilidad_al_kpi;
+      const s2b = s3 * p.factor_de_acoplamiento;
+      const good = s3 * (1 - cc);
+      const s1 = Math.max(0.01, p.s1_potencial_creativo_base / (1 + good * p.factor_atenuacion_creativa));
+      const dc = p.s5_laser_identidad * (1 - nn) * p.coherencia_base_alineamiento * (1 - cc) - p.gamma_coeficiente_disipativo * nn * cc;
+      const dn = s2b * p.beta_generacion_entropia * (1 - cc) * (1 - nn) - p.s2_eficiencia_coordinacion * cc * p.s5_laser_identidad * nn;
+      const df = -good * p.factor_de_desgaste_cultural * ff;
+      return [dc, dn, df, s1, good];
+    }
+    function simRK4(cambios) {
+      const p = Object.assign({}, META.base, cambios || {});
+      let c = 0.8, n = 0.2, f = 0.8;
+      const dt = 0.25, steps = 208;
+      const cH = [], nH = [], fH = [], s1H = [];
+      let lastG = 0;
+      for (let i = 0; i <= steps; i++) {
+        const d0 = deriv(c, n, f, p);
+        cH.push(c); nH.push(n); fH.push(f); s1H.push(d0[3]); lastG = d0[4];
+        if (i === steps) break;
+        const k1 = deriv(c, n, f, p);
+        const k2 = deriv(c + 0.5*dt*k1[0], n + 0.5*dt*k1[1], f + 0.5*dt*k1[2], p);
+        const k3 = deriv(c + 0.5*dt*k2[0], n + 0.5*dt*k2[1], f + 0.5*dt*k2[2], p);
+        const k4 = deriv(c + dt*k3[0], n + dt*k3[1], f + dt*k3[2], p);
+        c = Math.max(0, Math.min(1, c + (dt/6)*(k1[0] + 2*k2[0] + 2*k3[0] + k4[0])));
+        n = Math.max(0, Math.min(1, n + (dt/6)*(k1[1] + 2*k2[1] + 2*k3[1] + k4[1])));
+        f = Math.max(0, Math.min(1, f + (dt/6)*(k1[2] + 2*k2[2] + 2*k3[2] + k4[2])));
+      }
+      return { c: cH, n: nH, f: fH, s1: s1H, fin: { c, n, f, s1: s1H[s1H.length-1], good: lastG } };
+    }
+    const sK = document.getElementById("s_k"), sS5 = document.getElementById("s_s5"), sS2 = document.getElementById("s_s2"), sG = document.getElementById("s_g"), chkRC = document.getElementById("chk_rc");
+    const btns = document.getElementById("btns");
+    function applyPreset(pid) {
+      activePreset = pid;
+      const ch = presets[pid].cambios || {};
+      sK.value = ch.sensibilidad_al_kpi ?? META.base.sensibilidad_al_kpi;
+      sS5.value = ch.s5_laser_identidad ?? META.base.s5_laser_identidad;
+      sS2.value = ch.s2_eficiencia_coordinacion ?? META.base.s2_eficiencia_coordinacion;
+      sG.value = ch.gamma_coeficiente_disipativo ?? META.base.gamma_coeficiente_disipativo;
+      render();
+    }
+    Object.keys(presets).forEach(k => {
+      const b = document.createElement("button");
+      b.textContent = presets[k].nombre;
+      b.onclick = () => applyPreset(k);
+      btns.appendChild(b);
+    });
+    [sK, sS5, sS2, sG].forEach(el => el.addEventListener("input", () => { activePreset = ""; render(); }));
+    chkRC.addEventListener("change", render);
+    function poly(arr) {
+      return arr.map((v, i) => `${(55 + (i/(arr.length-1))*775).toFixed(1)},${(260 - Math.max(0,Math.min(1,v))*220).toFixed(1)}`).join(" ");
+    }
+    function render() {
+      const keys = Object.keys(presets);
+      [...btns.children].forEach((b, idx) => b.classList.toggle("active", keys[idx] === activePreset));
+      document.getElementById("v_k").textContent = Number(sK.value).toFixed(2);
+      document.getElementById("v_s5").textContent = Number(sS5.value).toFixed(2);
+      document.getElementById("v_s2").textContent = Number(sS2.value).toFixed(2);
+      document.getElementById("v_g").textContent = Number(sG.value).toFixed(2);
+      const out = simRK4({
+        sensibilidad_al_kpi: Number(sK.value),
+        s5_laser_identidad: Number(sS5.value),
+        s2_eficiencia_coordinacion: Number(sS2.value),
+        gamma_coeficiente_disipativo: Number(sG.value),
+      });
+      const f = out.fin;
+      document.getElementById("kpis").innerHTML = `
+        <div class="metric"><span>Coherence C(52)</span><strong>${f.c.toFixed(3)}</strong></div>
+        <div class="metric"><span>Entropic Noise N(52)</span><strong>${f.n.toFixed(3)}</strong></div>
+        <div class="metric"><span>Cultural Strength F(52)</span><strong>${f.f.toFixed(3)}</strong></div>
+        <div class="metric"><span>S1 Creative Potential</span><strong>${f.s1.toFixed(3)}</strong></div>
+        <div class="metric"><span>Goodhart Effect</span><strong>${f.good.toFixed(3)}</strong></div>
+      `;
+      let rcSvg = "";
+      if (chkRC.checked) {
+        const rc = META.reality_check;
+        const idxX = [0, 40, 80, 120, 160, 208];
+        rc.nhs.obs.forEach((v, i) => {
+          const x = 55 + (idxX[i] / 208) * 775;
+          const y = 260 - v * 220;
+          rcSvg += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>`;
+        });
+        rc.gallup.obs.forEach((v, i) => {
+          const x = 55 + (idxX[i] / 208) * 775;
+          const y = 260 - v * 220;
+          rcSvg += `<rect x="${(x-4).toFixed(1)}" y="${(y-4).toFixed(1)}" width="8" height="8" fill="#b91c1c" stroke="#ffffff" stroke-width="1.2"/>`;
+        });
+      }
+      document.getElementById("chart").innerHTML = `
+        <line x1="55" y1="260" x2="830" y2="260" stroke="#94a3b8" stroke-width="1"/>
+        <line x1="55" y1="40" x2="55" y2="260" stroke="#94a3b8" stroke-width="1"/>
+        <polyline fill="none" stroke="#0f766e" stroke-width="2.6" points="${poly(out.c)}"/>
+        <polyline fill="none" stroke="#d97706" stroke-width="2.2" points="${poly(out.n)}"/>
+        <polyline fill="none" stroke="#b91c1c" stroke-width="2.0" stroke-dasharray="5,3" points="${poly(out.f)}"/>
+        <polyline fill="none" stroke="#1e3a8a" stroke-width="2.0" stroke-dasharray="2,2" points="${poly(out.s1)}"/>
+        ${rcSvg}
+      `;
+    }
+    applyPreset("S4_Coordinated_VSM_Governance");
+  </script>
+</body>
+</html>
